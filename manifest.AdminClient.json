@@ -1,13 +1,13 @@
 {
   "appId": "AdminClient",
-  "version": "0.0.0.240",
+  "version": "0.0.0.241",
   "minimumVersion": "0.0.0.5",
-  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261203-botstats-1.0.1.254-admin-0.0.0.240-6d6x-2.5.265.0/AdminClient-0.0.0.240-win-x64-selfcontained.zip",
-  "updaterUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261203-botstats-1.0.1.254-admin-0.0.0.240-6d6x-2.5.265.0/Updater.exe",
-  "sha256": "7553b7f629c68b8b554eaa8eb61c9509918324587fea3ad133ce0fcaf1be56dc",
+  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261203-botstats-1.0.1.255-admin-0.0.0.241-6d6x-2.5.266.0/AdminClient-0.0.0.241-win-x64-selfcontained.zip",
+  "updaterUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261203-botstats-1.0.1.255-admin-0.0.0.241-6d6x-2.5.266.0/Updater.exe",
+  "sha256": "86a35ba3ad31c1a091e894a05e2fa203c996e0979fccafe4f2cac03ca617a5d8",
   "nativeV2Sha256": "80e680bc6aecd8b9974dfd6365d7f4cd8bb5f0295ad6e508c3c45992f06e80dc",
   "nativeV2Abi": "2.6",
-  "releaseNotes": "Добавлены замеры задержек удалённого стола. Обновлены окно подключения, чат и управление заморозкой.",
+  "releaseNotes": "Исправлены запуск основного просмотрщика, ложные обрывы при перетаскивании окон и завершение просмотра.",
   "files": [
     {
       "path": "Accessibility.dll",
@@ -15,19 +15,19 @@
     },
     {
       "path": "AdminClient.deps.json",
-      "sha256": "abd865905d29bd0e7e39cd1faca32dd3e1504a5059b97224162f81509e00180e"
+      "sha256": "d01bae5abb684d131c47186041ca1104eec3fd1030f5bbeea739451900baba99"
     },
     {
       "path": "AdminClient.dll",
-      "sha256": "c72b269c200480d85699d77f44aa269edc6fdc378ebcda8a7425a499bb479740"
+      "sha256": "3985d15b4146cdd8e35e6bd8a0f90f641dc5fad3d2c013b578f94fa395a213e0"
     },
     {
       "path": "AdminClient.exe",
-      "sha256": "0bc80153ee9e99852afb0f7e899df9312327a11ba4e6b8de56eb8aa61fbbb78e"
+      "sha256": "675a7a6d5039d6901e6c0004721c38ce7a400ceed63903375601c32ea4410d95"
     },
     {
       "path": "AdminClient.pdb",
-      "sha256": "f32782e09cde736bb79e3e65cd7f98551488893f9c3919d0a73440fc98e3e7b3"
+      "sha256": "a72d2ff557c343669a1e7ccb4ab9f90b5a1d3115c2fc80d5fdebe393c5c869ea"
     },
     {
       "path": "AdminClient.runtimeconfig.json",
@@ -35,7 +35,7 @@
     },
     {
       "path": "Apps/Updater.exe",
-      "sha256": "f7a0618c44ab3b6610566c48e88891f7864e2cf3b8060037befdd529d4c3b4c5"
+      "sha256": "bfedf095a0f93da01070c075dd2b51921c4bc0ee9da41d5f0e696f3df201d665"
     },
     {
       "path": "BouncyCastle.Cryptography.dll",
@@ -131,11 +131,11 @@
     },
     {
       "path": "GameRemote.Viewer.dll",
-      "sha256": "7831c3b4c358501cd23ee729f5e1b272be8f288b87e954607174da2b3c089000"
+      "sha256": "9d76625ab049f12d3ecbe21d13bdf16789279fb2c8d17f9f6622abb7be6ffc22"
     },
     {
       "path": "GameRemote.Viewer.pdb",
-      "sha256": "3cddeb3b51dc12949d18eabf46b5978bb532a555322dbf1f21ec6f7fc2c26351"
+      "sha256": "fd71ffdc297e1d73e1d67137c151b0ac8dfc4bb944fc8aa91f9b2bc6cd16a07b"
     },
     {
       "path": "HtmlAgilityPack.dll",
@@ -1346,5 +1346,5 @@
       "sha256": "3a9b23244309599ec9ae6f327580d063bafc99192753229dcb3be133e05c849c"
     }
   ],
-  "fileName": "AdminClient-0.0.0.240-win-x64-selfcontained.zip"
+  "fileName": "AdminClient-0.0.0.241-win-x64-selfcontained.zip"
 }
