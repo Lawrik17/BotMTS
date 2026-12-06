@@ -1,13 +1,13 @@
 {
   "appId": "AdminClient",
-  "version": "0.0.0.245",
+  "version": "0.0.0.246",
   "minimumVersion": "0.0.0.5",
-  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261206-botstats-1.0.1.259-admin-0.0.0.245-6d6x-2.5.270.0/AdminClient-0.0.0.245-win-x64-selfcontained.zip",
-  "updaterUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261206-botstats-1.0.1.259-admin-0.0.0.245-6d6x-2.5.270.0/Updater.exe",
-  "sha256": "f75ba72fc80aaa3775e940349c4998456461f31883642edbfad2d9acbb83cd09",
+  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261206-botstats-1.0.1.260-admin-0.0.0.246-6d6x-2.5.271.0/AdminClient-0.0.0.246-win-x64-selfcontained.zip",
+  "updaterUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261206-botstats-1.0.1.260-admin-0.0.0.246-6d6x-2.5.271.0/Updater.exe",
+  "sha256": "632857e7a76c74cadd6faf5b2cf809e2a372a23a8aca77073307ea76a87d0985",
   "nativeV2Sha256": "80e680bc6aecd8b9974dfd6365d7f4cd8bb5f0295ad6e508c3c45992f06e80dc",
   "nativeV2Abi": "2.6",
-  "releaseNotes": "Обновлены общие компоненты сценариев прогрева для совместимости с BotStats и 6D6X6.",
+  "releaseNotes": "В отчёте по каждой игре отдельно видны записанный маршрут, обнаруженная компиляция шейдеров и пути кэша. Можно открыть черновик после первого прохода.",
   "files": [
     {
       "path": "Accessibility.dll",
@@ -15,19 +15,19 @@
     },
     {
       "path": "AdminClient.deps.json",
-      "sha256": "5959e933a4c4eb3dda1988ca1ac59f6e8f43a5be3dd8e6b3575852f37b84e371"
+      "sha256": "d6885c8faacae9caf69c06653cff882d97067c3fc7c8ae49a34d4b4ad3a6e988"
     },
     {
       "path": "AdminClient.dll",
-      "sha256": "c7352fdb957764b146545105a0edce6370154293eb2200a4d8cf2cbffb1a4b24"
+      "sha256": "00d9de0c601ee18826a877ae9297a2f1c756bd71206a4a6e47e4044ad0daa611"
     },
     {
       "path": "AdminClient.exe",
-      "sha256": "0709b9470053d895d0827eb0fac77040ec2f995a836a2ae990d3fe8a824ec4a8"
+      "sha256": "8d17ed519b458085b22161c45d5dada187c9fc8ef17542484eee5546423c8d0c"
     },
     {
       "path": "AdminClient.pdb",
-      "sha256": "a5e933255891425eaa6b27b644af2c87bb68606be64fc5bdf272adfa3f3838fa"
+      "sha256": "c2b98f140ac5b758335287796e79eeb7fbf0a5611edf79992ab436957dd0b08c"
     },
     {
       "path": "AdminClient.runtimeconfig.json",
@@ -35,7 +35,7 @@
     },
     {
       "path": "Apps/Updater.exe",
-      "sha256": "fa3074958980ef7ce0acedec62e60085240507df034e647df7d4844fd5ec5160"
+      "sha256": "914c30a59924526ce185299e0f675cab9cafb6ae38249795a3b0d74a703ed21d"
     },
     {
       "path": "BouncyCastle.Cryptography.dll",
@@ -43,11 +43,11 @@
     },
     {
       "path": "ClusterPeer.dll",
-      "sha256": "56ed925ba1a2846c535f89343f2e1140ab92a944380246ae02ee7d41e9032b94"
+      "sha256": "d148a0569e291ec2228ca64e44437ae4ac117facb99c7f656199a05889941e72"
     },
     {
       "path": "ClusterPeer.pdb",
-      "sha256": "69ad0dadb6a6433bd1d1335bb4ec4d128ea82042ce0049a6296d5c871d23d180"
+      "sha256": "011eb6cfd13e6e20f0fea7217e7d9664c020764992126d29b8a725ff175d415c"
     },
     {
       "path": "Common.Logging.Core.dll",
@@ -59,11 +59,11 @@
     },
     {
       "path": "CommonModels.dll",
-      "sha256": "62d6bae0999dbdebc1fe892c6c50c52e5327e1835457353de2d6f64cc287314e"
+      "sha256": "5545bea728bc45d66c6f3b25b73dfba422d8f610598c5d05d20f68c2297a0830"
     },
     {
       "path": "CommonModels.pdb",
-      "sha256": "e51ee575227c0edb288ef652986b2e935f851f3706d4686e5db16d6840fdf66e"
+      "sha256": "f1162535044a649583f342265a64c8734bc2c2ea17a708a872bc05dc6a06db40"
     },
     {
       "path": "CommunityToolkit.Mvvm.dll",
@@ -79,11 +79,11 @@
     },
     {
       "path": "Deployment.Core.dll",
-      "sha256": "e502e8c38421a5c84076814d5be9d7788c65ce91fb9182e20fa6db4334670c84"
+      "sha256": "911a8fbe8e8d64ecdf1fc3fdd143cf87502f5f328ef57b1ae1ee24e9e6417617"
     },
     {
       "path": "Deployment.Core.pdb",
-      "sha256": "2500884d41d720449ebde033d86cfe2859a2b5246fc38d9b0c13bad2f8b99be0"
+      "sha256": "6e2152aa4c3f56ea128f46c561626739320e96467a5c897c23f4c987001191de"
     },
     {
       "path": "DirectWriteForwarder.dll",
@@ -131,11 +131,11 @@
     },
     {
       "path": "GameRemote.Viewer.dll",
-      "sha256": "b2b45e4e9b66d21f12f6fd7457dc5063aa4a3451a74937be9bc54570579befe3"
+      "sha256": "cb6fd66554e7304b2147e9e369ca3f0cf2804b70dd25e65195c73cf96983d188"
     },
     {
       "path": "GameRemote.Viewer.pdb",
-      "sha256": "d6fe040072a37d68e4a7261b665f8fddab6da813f72ce0928f9e294d3dd10c86"
+      "sha256": "2502dc0a4ce2ce063c8341039c0f5f68c09d352165a2a9fa5060f475a4ace0fb"
     },
     {
       "path": "HtmlAgilityPack.dll",
@@ -283,11 +283,11 @@
     },
     {
       "path": "Platform.Core.dll",
-      "sha256": "b7fc6609f9727f61ebc6885b099d777971337bcb4f2cf5a6279b9ed6f0a812fe"
+      "sha256": "822f2e7b2b068c5c08811b86f6bfe8bfbcd2ebac3c02c9beb7034fe370687019"
     },
     {
       "path": "Platform.Core.pdb",
-      "sha256": "42521ab11820053e7aaee0133692c97bc8fd187c320e90db25c9edf5c6bfa5bd"
+      "sha256": "c0b4fd6e559cd05eba3c7d09c44455861a8e4f6ddc6ecb90247073e7f111ba2c"
     },
     {
       "path": "PresentationCore.dll",
@@ -367,11 +367,11 @@
     },
     {
       "path": "Shared.UI.dll",
-      "sha256": "94f677f5a43d698e05866c75c25356f666742ade838d45b9a2d0b17dc76bb84c"
+      "sha256": "adcd9c263de7a419bf68fadc5f504de469f35ba138c719281718dbdb20d75356"
     },
     {
       "path": "Shared.UI.pdb",
-      "sha256": "a793e8df285ec862ab2abbff9df52c54c7740f765d84457185e3da6d23867100"
+      "sha256": "6fbb2a336e4a6d31704961264b90d5e4cf0f5419dcb8e1268011c384417ff37d"
     },
     {
       "path": "SharpGen.Runtime.COM.dll",
@@ -1151,11 +1151,11 @@
     },
     {
       "path": "Torrent.Core.dll",
-      "sha256": "e48d9e2fc7da3388bd8021fb029ebae6c5a9c05e99f1ffafca4d52aad323b5ed"
+      "sha256": "45533a15f382fb4db18693439efbf3f10201ed9684de02444ff59c0a07998d26"
     },
     {
       "path": "Torrent.Core.pdb",
-      "sha256": "a6bde7b8db3213185573bff92903f22f1bd3884a1292eef21da5f4bf75f5638e"
+      "sha256": "026ae28a4e0c81b88e0cd0f65f928a6bbbea910d786cb6aefc7c8c713f663f79"
     },
     {
       "path": "UIAutomationClient.dll",
@@ -1346,5 +1346,5 @@
       "sha256": "3a9b23244309599ec9ae6f327580d063bafc99192753229dcb3be133e05c849c"
     }
   ],
-  "fileName": "AdminClient-0.0.0.245-win-x64-selfcontained.zip"
+  "fileName": "AdminClient-0.0.0.246-win-x64-selfcontained.zip"
 }
