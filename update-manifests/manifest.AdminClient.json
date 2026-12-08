@@ -1,13 +1,13 @@
 {
   "appId": "AdminClient",
-  "version": "0.0.0.247",
+  "version": "0.0.0.248",
   "minimumVersion": "0.0.0.5",
-  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261207-botstats-1.0.1.262-admin-0.0.0.247-6d6x-2.5.272.0/AdminClient-0.0.0.247-win-x64-selfcontained.zip",
-  "updaterUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261207-botstats-1.0.1.262-admin-0.0.0.247-6d6x-2.5.272.0/Updater.exe",
-  "sha256": "df81bd227dd3e9d57c4cc1efa52dfa780ee877a9faaee0c83498d72bd94902c2",
+  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261208-botstats-1.0.1.263-admin-0.0.0.248-6d6x-2.5.273.0/AdminClient-0.0.0.248-win-x64-selfcontained.zip",
+  "updaterUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261208-botstats-1.0.1.263-admin-0.0.0.248-6d6x-2.5.273.0/Updater.exe",
+  "sha256": "67202651ba7d15fc8edb83156321daa8387e4e4c9b9326a29d301b4f5d3cbebc",
   "nativeV2Sha256": "80e680bc6aecd8b9974dfd6365d7f4cd8bb5f0295ad6e508c3c45992f06e80dc",
   "nativeV2Abi": "2.6",
-  "releaseNotes": "Управление АвтоЛогином выбранного домашнего ПК из окна удалённого стола.",
+  "releaseNotes": "В проводнике появились значки, сортировка и переход к дискам. На панели удалённого стола доступны символические ссылки, редактор BAT и упаковка BAT в EXE со сведениями о версии.",
   "files": [
     {
       "path": "Accessibility.dll",
@@ -15,19 +15,19 @@
     },
     {
       "path": "AdminClient.deps.json",
-      "sha256": "8627bad0625900754b0555cd467286994090bfd33c4913cc5a2552286e3893a5"
+      "sha256": "aa5c707ff297ed30943fa6b673733f26526f7eaf437fc19aac5fe2b9125811a0"
     },
     {
       "path": "AdminClient.dll",
-      "sha256": "4c29078ac11c1097c031677d47bae75837970ffff220b26f2d8e625ce2f67b34"
+      "sha256": "39c5b007486f60c48c798190dc16d7daa917db0162a2baa3c3191636829cfd30"
     },
     {
       "path": "AdminClient.exe",
-      "sha256": "21315c06a068f375fda10daf0f84e3c59876f38d4fac9a684d84be7abc79a9ac"
+      "sha256": "7b3690f669e84ef1244fc3fa67edbe88da907099180f2e25375eb3915c43a4c8"
     },
     {
       "path": "AdminClient.pdb",
-      "sha256": "b4c80eb40e9cab69acffb844f30ad2fe7aa77a2966df051693e1b78de82f0cbe"
+      "sha256": "22adc412354a8bc47207c5c534059c3f94aaec5aa2bf37f38a55073a46e8c1ef"
     },
     {
       "path": "AdminClient.runtimeconfig.json",
@@ -35,7 +35,7 @@
     },
     {
       "path": "Apps/Updater.exe",
-      "sha256": "914c30a59924526ce185299e0f675cab9cafb6ae38249795a3b0d74a703ed21d"
+      "sha256": "61543dab83be992db8379cf880db6e0cc2d284e621e13399019388cd2ea51a32"
     },
     {
       "path": "BouncyCastle.Cryptography.dll",
@@ -131,11 +131,11 @@
     },
     {
       "path": "GameRemote.Viewer.dll",
-      "sha256": "c4e19b805fdc85eeeea2a599365a8d678b49ca700447f23f5771e308cea41636"
+      "sha256": "d278fa1c63ebb32122d9f937014fff855e3fe968791a9e8b7e190f947e1d01a1"
     },
     {
       "path": "GameRemote.Viewer.pdb",
-      "sha256": "4ec03924cbce0ea94c9d2158936bf0265efaffd9b71662a61309e699742a4ff5"
+      "sha256": "31acfef0406db89a71b1f72fabdab35fd2575402d572db32e29923b6c63f4dac"
     },
     {
       "path": "HtmlAgilityPack.dll",
@@ -367,11 +367,11 @@
     },
     {
       "path": "Shared.UI.dll",
-      "sha256": "4c3991f6f3f82f0a1df29241bfdbda51d986feca751b3b9556b784c7059280c0"
+      "sha256": "13f77bea348e40c551b9dd0a12598c05dcb0ce86b6a1ba263dc83a8859cce760"
     },
     {
       "path": "Shared.UI.pdb",
-      "sha256": "83d241c287626f924fd0a058bd923a03bfb840f66eb891160fe93806d704d6b4"
+      "sha256": "073ae2191a679412a4bde43c5e5c4b4d78c3fbba9b3a3ea4ef5d58ff2903b060"
     },
     {
       "path": "SharpGen.Runtime.COM.dll",
@@ -1346,5 +1346,5 @@
       "sha256": "3a9b23244309599ec9ae6f327580d063bafc99192753229dcb3be133e05c849c"
     }
   ],
-  "fileName": "AdminClient-0.0.0.247-win-x64-selfcontained.zip"
+  "fileName": "AdminClient-0.0.0.248-win-x64-selfcontained.zip"
 }
