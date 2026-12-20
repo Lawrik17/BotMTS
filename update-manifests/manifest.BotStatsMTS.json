@@ -1,13 +1,13 @@
 {
   "appId": "BotStatsMTS",
-  "version": "1.0.1.292",
+  "version": "1.0.1.293",
   "minimumVersion": "1.0.0.0",
-  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261220-botstats-1.0.1.292-admin-0.0.0.277-6d6x-2.5.302.0/BotStatsMTS-1.0.1.292-win-x64-selfcontained.zip",
-  "updaterUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261220-botstats-1.0.1.292-admin-0.0.0.277-6d6x-2.5.302.0/Updater.exe",
-  "sha256": "df52c1727f72eae90c803235932fc71700ae855d4a88e3a6628c92321dcbf193",
+  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261221-botstats-1.0.1.293-admin-0.0.0.278-6d6x-2.5.303.0/BotStatsMTS-1.0.1.293-win-x64-selfcontained.zip",
+  "updaterUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261221-botstats-1.0.1.293-admin-0.0.0.278-6d6x-2.5.303.0/Updater.exe",
+  "sha256": "6741a76abf78eeefe4e2928a14b4aa767103bb7e65ad56cf51f1db5eb9d74e04",
   "nativeV2Sha256": "d6831d56ba72985e7c0f513a7b1d3b1a4b2624be66266e63dcd1c2c50575f67d",
   "nativeV2Abi": "2.6",
-  "releaseNotes": "Записанный маршрут до главного меню проверяется повторным запуском независимо от подтверждения окончания компиляции шейдеров.",
+  "releaseNotes": "Автоматическое определение оператора домашнего ПК по внешнему IP, общие группы для плат и проверки пинга, обновление адресов при смене ПК. Поддержка источников GitHub и GitLab.",
   "files": [
     {
       "path": "Accessibility.dll",
@@ -19,7 +19,7 @@
     },
     {
       "path": "Apps/Updater.exe",
-      "sha256": "1b23d8dab176d5a8190e768875ad647c4286081459dd84bd21e07c984e03caa9"
+      "sha256": "448d1c370986c04876e3632b7b9c053e24416c10dc8eb2adf51163acc2f76a8d"
     },
     {
       "path": "BotStatsMTS.deps.json",
@@ -27,7 +27,7 @@
     },
     {
       "path": "BotStatsMTS.dll",
-      "sha256": "bcf35c942ad7de4d7f41896b5f9de583488e241177fb73c3b4ecc2b0af0ac554"
+      "sha256": "2c323322da858b1dccc8301103145feb90f286e5da30c23c71ebebbe042bf70e"
     },
     {
       "path": "BotStatsMTS.dll.config",
@@ -35,11 +35,11 @@
     },
     {
       "path": "BotStatsMTS.exe",
-      "sha256": "6296969a22728b2fe824c3e4f75ff35a96be57a16a58354b8735b28a1eaa809a"
+      "sha256": "17b384079042ff159c77daa3bce5ec7a8c167035755fbe53d20d96dcc989818e"
     },
     {
       "path": "BotStatsMTS.pdb",
-      "sha256": "84beb332cb5c2837931d9edee27f31f2fbc66fb6e7b6b2a61cd97538d2e12f62"
+      "sha256": "b149f3f8456a4e145abd0e90559556cc5a0890a7e90e10399373526813dacd2d"
     },
     {
       "path": "BotStatsMTS.runtimeconfig.json",
@@ -51,11 +51,11 @@
     },
     {
       "path": "ClusterPeer.dll",
-      "sha256": "09afdf68e55e0e907a1cab4022aa3a2c6a523b76aec9be823c0d6e8e9fbbf50f"
+      "sha256": "f47a730cc891e18a8463cce68e6d37cc6c0e43fdf8a993e70a29a57ff55dc2a6"
     },
     {
       "path": "ClusterPeer.pdb",
-      "sha256": "f1ff87c919be0de5d809eaab702a87ca41b13ea0ce3a2ad2a40921d21c9ff7ef"
+      "sha256": "ad4022ff9cfb13415c77e710fbb44fd62c8bdba987bdeb29d01762289d78a355"
     },
     {
       "path": "Common.Logging.Core.dll",
@@ -67,11 +67,11 @@
     },
     {
       "path": "CommonModels.dll",
-      "sha256": "08f637b3719fdfde6d6430ec886288b13f359723cdd161759e0b825a17e310b0"
+      "sha256": "2d91ad3c6f9ad768a4f5f753fdca3e65b5821d8c30c3eb60ec3555b8ce9441d3"
     },
     {
       "path": "CommonModels.pdb",
-      "sha256": "3c5823fe1c457f791ff2ff36a6f4c9525f4a601046c9c221cc8418d58918820d"
+      "sha256": "0651d38767b920f84700d9c0b251101db7d889738736b4ddd8b1e1c7e350abb3"
     },
     {
       "path": "CommunityToolkit.Mvvm.dll",
@@ -91,11 +91,11 @@
     },
     {
       "path": "Deployment.Core.dll",
-      "sha256": "3354e19bf763335b5eada3bc0446a7d55e26baf9db397abbdc1dd47ef1b030ad"
+      "sha256": "3962e2b7a41af2c4e8e83016ce28507c101a2a04e8bfe1eea252047f3c8eaa63"
     },
     {
       "path": "Deployment.Core.pdb",
-      "sha256": "1c9ecc7605e10935c02b4cebd429d4775e3476b023e78a7cba967757eff63b68"
+      "sha256": "b16c58fc80bda2919bee64a9281d93d884006f5140535761a5e0d04f4f395b50"
     },
     {
       "path": "DirectWriteForwarder.dll",
@@ -135,51 +135,51 @@
     },
     {
       "path": "FogPlayParser.Core.dll",
-      "sha256": "8ae078ccce540fdd275f899445a9158688b9eaeeb35ad1aecba4b50a08481476"
+      "sha256": "f35802e7ff8004c7efa51a6b55954f00617fd506cd35903f25bde5efdfba81df"
     },
     {
       "path": "FogPlayParser.Core.pdb",
-      "sha256": "b7d2736b7fa233139d8f2d67342847d9a2c5adc9a86418a103b19b58120c3769"
+      "sha256": "e22a5366ddef9f072c15a33d23fa2ca06b64c629d761398bc8c6d10b9720fadd"
     },
     {
       "path": "FogPlayParser.UI.dll",
-      "sha256": "4058f910d3e99d3760e9fa9537b48dfbcc0c968815a2a31d67eebf9336fcf9a7"
+      "sha256": "9bf4574eaf3dcf03d2be49ffafc31df3338b071e93cf9fc4021b83245aba74ae"
     },
     {
       "path": "FogPlayParser.UI.pdb",
-      "sha256": "86e3a5cd3314392d3c777cbee4f8d6f94860058f55bcf4974a032a55e93a9fc4"
+      "sha256": "790313e4c7e94a265b0a296cfcd39d8a9662f5d10a2694ab513b3d757ca9ce3d"
     },
     {
       "path": "GameCatalog.Core.dll",
-      "sha256": "4355234f9c5d82f29fd766eb0942c2b1b46d0ca8f673dfa41f62931fca11f230"
+      "sha256": "1cbe026e02798b69cd8644f1b8d9bf3df120a10bab44e060e07d5f7404319f81"
     },
     {
       "path": "GameCatalog.Core.pdb",
-      "sha256": "ecd29a1d395966346b4d398888e71405fa78f999184e3de94e909cf67fd574ca"
+      "sha256": "7375335b48c33be69c2f913cba6f3a2d848df11adcf498551326c67e798b956f"
     },
     {
       "path": "GameDelivery.Node.dll",
-      "sha256": "d5108b74a6baff4c42cf41e4cd36b4ca3cf4da1c7f6aae7a374f2c9960210491"
+      "sha256": "685404a48bdfafb9f8f7beb263bb2a94513be134c7c263b0edd88a8764d18cc4"
     },
     {
       "path": "GameDelivery.Node.pdb",
-      "sha256": "3deb1c1dc5c8411266036318f9fb472ce92d3c3956075ca1d56ab54ddc59469f"
+      "sha256": "891f4739c4026bd66908f4e5ab67244227711f356af572f33df3fe15dff5c7e6"
     },
     {
       "path": "GameRemote.NativeV2.Managed.dll",
-      "sha256": "15cce1a95ba0562ec9f0fd11291ba7dcd2a284d3da47f8087392e7fd0a7be96b"
+      "sha256": "aaa1f01397c203e73c267f193ee33c409fc71bf18f5f3d11f5cef4967882093d"
     },
     {
       "path": "GameRemote.NativeV2.Managed.pdb",
-      "sha256": "c867a1590a5a979cf451ab45848cf614d22d96ad54aa175d8ed7a1912150b465"
+      "sha256": "6599d45a63f503e6486c62ca1bdf8cf1244524f917e2e7196f866ee646e35fec"
     },
     {
       "path": "GameRemote.Viewer.dll",
-      "sha256": "7fa931965b3174235c8400a6cf7af9d7124d19acaee39b919a8aaafcd2b3f56c"
+      "sha256": "dbb14459b5ea63f017c1351100126e15fd49070de234d50e38829eb5effe6092"
     },
     {
       "path": "GameRemote.Viewer.pdb",
-      "sha256": "238fa6e1bdba5757d2025e10967139f68e9975796fe3a998fb92492daf018cf2"
+      "sha256": "fc1169e5d5faaa1df58e28c59aa60339c1f72c3161429d9a110438ddc33a5d35"
     },
     {
       "path": "HtmlAgilityPack.dll",
@@ -435,11 +435,11 @@
     },
     {
       "path": "Platform.Core.dll",
-      "sha256": "7e2264d2f4b816ea80a64e7b70e9c4b1a3414818733e549998a5cdd8fa1a27b3"
+      "sha256": "cebfa2e135fd1fbe836b173aefb57961e925b6b41a212e09de44eca0c9b0f8e8"
     },
     {
       "path": "Platform.Core.pdb",
-      "sha256": "21b0041e097b71c8378046ee30239ccef633339ecb78ea48d25ee6e118bedba9"
+      "sha256": "be39cf1b9a0ffd255c095690d225a783b8d11248f7c3573da75f10e1fb0863bd"
     },
     {
       "path": "PresentationCore.dll",
@@ -527,15 +527,15 @@
     },
     {
       "path": "ServerManagement.Agent/BotStats.ServerManagement.Agent.dll",
-      "sha256": "e0831a9f5d60cf57ca737eb16e830eb2f08eddb448e025375d81317ae1e3fe05"
+      "sha256": "29d656d3e9dc78e65eeb060519f944136a297cf17da8d3e3f995d7185b417985"
     },
     {
       "path": "ServerManagement.Agent/BotStats.ServerManagement.Agent.exe",
-      "sha256": "9db1ed1e4eb0a315f78231e68095d0cffaff23b06caff3abc396ab8363a05cbd"
+      "sha256": "c099c7a37aea30e10a37d57eb210adf8fc6d6c982bb0b2e8a87b0051266e45b9"
     },
     {
       "path": "ServerManagement.Agent/BotStats.ServerManagement.Agent.pdb",
-      "sha256": "26fec61ae789cd92affcbc7f473b95ded4a39308a4281e209777c0e5278ad2c6"
+      "sha256": "0ad257101ff5fee5f796988f787d4e02b77edda45ed1790dae6f19244056ab74"
     },
     {
       "path": "ServerManagement.Agent/BotStats.ServerManagement.Agent.runtimeconfig.json",
@@ -543,11 +543,11 @@
     },
     {
       "path": "ServerManagement.Agent/CommonModels.dll",
-      "sha256": "08f637b3719fdfde6d6430ec886288b13f359723cdd161759e0b825a17e310b0"
+      "sha256": "2d91ad3c6f9ad768a4f5f753fdca3e65b5821d8c30c3eb60ec3555b8ce9441d3"
     },
     {
       "path": "ServerManagement.Agent/CommonModels.pdb",
-      "sha256": "3c5823fe1c457f791ff2ff36a6f4c9525f4a601046c9c221cc8418d58918820d"
+      "sha256": "0651d38767b920f84700d9c0b251101db7d889738736b4ddd8b1e1c7e350abb3"
     },
     {
       "path": "ServerManagement.Agent/Deploy-ServerManagementAgent.ps1",
@@ -555,11 +555,11 @@
     },
     {
       "path": "ServerManagement.Agent/Deployment.Core.dll",
-      "sha256": "3354e19bf763335b5eada3bc0446a7d55e26baf9db397abbdc1dd47ef1b030ad"
+      "sha256": "3962e2b7a41af2c4e8e83016ce28507c101a2a04e8bfe1eea252047f3c8eaa63"
     },
     {
       "path": "ServerManagement.Agent/Deployment.Core.pdb",
-      "sha256": "1c9ecc7605e10935c02b4cebd429d4775e3476b023e78a7cba967757eff63b68"
+      "sha256": "b16c58fc80bda2919bee64a9281d93d884006f5140535761a5e0d04f4f395b50"
     },
     {
       "path": "ServerManagement.Agent/FFmpeg.AutoGen.dll",
@@ -599,7 +599,7 @@
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.EncoderBench.exe",
-      "sha256": "977497332c5fc577ed92614542517c54f94df45d8c53fd01d96e1a9ad888afdc"
+      "sha256": "ff287c3090437f079b15bedfb05cc43e4d6072343d315c30daebad02ffe3065b"
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.Host.Standard.deps.json",
@@ -607,15 +607,15 @@
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.Host.Standard.dll",
-      "sha256": "70195af9c5031e92edf34fc30a21e3ba83484c8b61d5038f6b384aa0143a9aaf"
+      "sha256": "c9f6696c83b4b6d7413541963d079779ee1c146a693687a0c76d73775276124c"
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.Host.Standard.exe",
-      "sha256": "50c822e935b95f9c1f20b4e6da5f7a666a4491f052f55d8fca0f7ea950fa218b"
+      "sha256": "fef8203bee9d549ba449892a47ea1e4f4f50918e1197e598c0dcf73980e05f7a"
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.Host.Standard.pdb",
-      "sha256": "2c955770c0841244313f6f2e33b195cb03af37ff83073a8de6651dd17aa5934e"
+      "sha256": "c68873ace352c15dfa63baa6f49bd54da6f4237a2a579002c888939a27f1657a"
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.Host.Standard.runtimeconfig.json",
@@ -627,15 +627,15 @@
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.Host.dll",
-      "sha256": "a4af054d87e4c5c12114965d5d4e9bfb3fb1917190e36bef6c53709066eda7f4"
+      "sha256": "5d61b723fed326a7891cf15c69fd749d0e6f4e10b4eab73bcf25cfef0dfa8910"
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.Host.exe",
-      "sha256": "e0902dafbe4e610ce6b7edf65206e6f1fef2e4ef0a1519d56285bc4c49ae3da5"
+      "sha256": "b1d5487fe0582748128df3a30b3fca0897ea7e74e6b94d63790b27f667cf11bd"
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.Host.pdb",
-      "sha256": "c207ff8dc03dd674ccbc226616073aaddd2b56efd154205eebe435d3c0ce4683"
+      "sha256": "d4fe421c1bd69c4af89f06278b17948cbe3a595518581425a105713cd0817a36"
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.Host.runtimeconfig.json",
@@ -643,11 +643,11 @@
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.NativeV2.Managed.dll",
-      "sha256": "15cce1a95ba0562ec9f0fd11291ba7dcd2a284d3da47f8087392e7fd0a7be96b"
+      "sha256": "aaa1f01397c203e73c267f193ee33c409fc71bf18f5f3d11f5cef4967882093d"
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/GameRemote.NativeV2.Managed.pdb",
-      "sha256": "c867a1590a5a979cf451ab45848cf614d22d96ad54aa175d8ed7a1912150b465"
+      "sha256": "6599d45a63f503e6486c62ca1bdf8cf1244524f917e2e7196f866ee646e35fec"
     },
     {
       "path": "ServerManagement.Agent/GameRemote.Host/Makaretu.Dns.Multicast.dll",
@@ -2727,11 +2727,11 @@
     },
     {
       "path": "ServerManagement.Agent/Platform.Core.dll",
-      "sha256": "7e2264d2f4b816ea80a64e7b70e9c4b1a3414818733e549998a5cdd8fa1a27b3"
+      "sha256": "cebfa2e135fd1fbe836b173aefb57961e925b6b41a212e09de44eca0c9b0f8e8"
     },
     {
       "path": "ServerManagement.Agent/Platform.Core.pdb",
-      "sha256": "21b0041e097b71c8378046ee30239ccef633339ecb78ea48d25ee6e118bedba9"
+      "sha256": "be39cf1b9a0ffd255c095690d225a783b8d11248f7c3573da75f10e1fb0863bd"
     },
     {
       "path": "ServerManagement.Agent/PowerShell/BotStats.ServerManagement.psm1",
@@ -3427,11 +3427,11 @@
     },
     {
       "path": "ServerManagement.Agent/Torrent.Core.dll",
-      "sha256": "97468683e32a3e5a573bec3e9dd464cf53206f5922a70e037d85cb5da1d112e6"
+      "sha256": "7b167dd6549cfa1cf1b3738305c2cfe2e4aa229b7ee3e6210409ec22e455b2b1"
     },
     {
       "path": "ServerManagement.Agent/Torrent.Core.pdb",
-      "sha256": "571f788cde8f72d206ae33dcc239c1ad34f5957baf334e0efb58871b4403c003"
+      "sha256": "42b9db530a1447fcc95b40a7454dca5cd59685f430f878b92b89bd62fa2a8312"
     },
     {
       "path": "ServerManagement.Agent/VirtualDisplay/License.txt",
@@ -3531,11 +3531,11 @@
     },
     {
       "path": "Shared.UI.dll",
-      "sha256": "879900e8ae6b71c1fd999f22c1337c25130a1c488fb7a8927819afce64b37b32"
+      "sha256": "9a5b12ad91f325d04cbd9c827898b433f55d5aebbfa80bd94450b99524364f74"
     },
     {
       "path": "Shared.UI.pdb",
-      "sha256": "8008f02293a45709d3816c1ab3e37defc5b7b88e4d89fbedf9c7396e08849e40"
+      "sha256": "9c4a88b6c878813da9ef8d514fecd310b7dac8c589e4f0e640d24542615fbc11"
     },
     {
       "path": "SharpGen.Runtime.COM.dll",
@@ -4331,19 +4331,19 @@
     },
     {
       "path": "Torrent.Core.dll",
-      "sha256": "97468683e32a3e5a573bec3e9dd464cf53206f5922a70e037d85cb5da1d112e6"
+      "sha256": "7b167dd6549cfa1cf1b3738305c2cfe2e4aa229b7ee3e6210409ec22e455b2b1"
     },
     {
       "path": "Torrent.Core.pdb",
-      "sha256": "571f788cde8f72d206ae33dcc239c1ad34f5957baf334e0efb58871b4403c003"
+      "sha256": "42b9db530a1447fcc95b40a7454dca5cd59685f430f878b92b89bd62fa2a8312"
     },
     {
       "path": "Torrent.MonoTorrent.dll",
-      "sha256": "8fc41cec84f103bc842dacf00ea1aa250fdac3e958f839c7e9bc281ab109e1b6"
+      "sha256": "9369e86bad1d268386429a33b047424c4026498027c9041dfb4d7b8d5600db06"
     },
     {
       "path": "Torrent.MonoTorrent.pdb",
-      "sha256": "19a0c4e77d2edbe1832b3448797ba1edc10f9d513d3e401dcb70fa020b86a2a4"
+      "sha256": "9b08fe78eb425199c4955c9f5d6ebd525945f126c0dd07845f906fc5c56be113"
     },
     {
       "path": "UIAutomationClient.dll",
@@ -4542,7 +4542,7 @@
       "sha256": "3a9b23244309599ec9ae6f327580d063bafc99192753229dcb3be133e05c849c"
     }
   ],
-  "fileName": "BotStatsMTS-1.0.1.292-win-x64-selfcontained.zip",
+  "fileName": "BotStatsMTS-1.0.1.293-win-x64-selfcontained.zip",
   "nativeV2LegacySha256": "28b3299fcbce2fa6a4a38ec52fcead6f66ecedb8f244d75688b6af4f9f0f681a",
   "nativeV2OfferCompatSha256": "ba48cd5dcc8f7c6b8c31c2c89eaa6c6f4ac2fdb9abb3b70cd5d98c80ff322ce8",
   "nativeV2PreviousSha256": "a0217dc70b861c1f0d402378015205c39bbe6733e86c2027055866f50dfaafd7",
