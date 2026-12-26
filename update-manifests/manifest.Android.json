@@ -1,0 +1,9 @@
+{
+  "packageName": "ru.botstats.mobile",
+  "versionCode": 7,
+  "version": "0.1.6",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.6/BotStats-0.1.6-arm64.apk",
+  "size": 14266927,
+  "sha256": "4cf8eef28978be787588216de5c8c4c4605de8192c3583c09f965edd5945cabb",
+  "releaseNotes": "Обновление BotStats Android 0.1.6"
+}
