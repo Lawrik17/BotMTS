@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 15,
-  "version": "0.1.14",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.14/BotStats-0.1.14-arm64.apk",
-  "size": 15922680,
-  "sha256": "c5088416125cad48141fd172c7f2067d99242c9c4d11446dd0f22f96ab237fc6",
-  "releaseNotes": "Файлы и картинки в чате, удаление своих сообщений и смена имени. На карточках домашних ПК — состояние заморозки Shadow Defender."
+  "versionCode": 16,
+  "version": "0.1.15",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.15/BotStats-0.1.15-arm64.apk",
+  "size": 15955448,
+  "sha256": "ed8629a811f1a753192658b9dcb09ff69cb023c64623f2fe890c7a35e705b1a3",
+  "releaseNotes": "В обзоре домашнего ПК видны частоты ядра и видеопамяти. Можно снять ограничения NVIDIA без остановки игры и проверить результат по датчикам. Занятость ПК определяется по данным 6D6X6 и BotStats. Обновлены показатели FPS и панель отправки сообщений."
 }
