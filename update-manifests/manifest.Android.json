@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 14,
-  "version": "0.1.13",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.13/BotStats-0.1.13-arm64.apk",
-  "size": 15824232,
-  "sha256": "0d6922f2a2f3b583d8b139b983b41bfd1c91350067b78c5a586ca60e3a35a542",
-  "releaseNotes": "Исправлены пустые названия игр и ложные предупреждения в карточках сессий. Если сервер не передал причину предупреждения, баннер не показывается."
+  "versionCode": 15,
+  "version": "0.1.14",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.14/BotStats-0.1.14-arm64.apk",
+  "size": 15922680,
+  "sha256": "c5088416125cad48141fd172c7f2067d99242c9c4d11446dd0f22f96ab237fc6",
+  "releaseNotes": "Файлы и картинки в чате, удаление своих сообщений и смена имени. На карточках домашних ПК — состояние заморозки Shadow Defender."
 }
