@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 11,
-  "version": "0.1.10",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.10/BotStats-0.1.10-arm64.apk",
+  "versionCode": 12,
+  "version": "0.1.11",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.11/BotStats-0.1.11-arm64.apk",
   "size": 15775080,
-  "sha256": "016095209fdb1343fee7f9a8a7649176298287c866675a4243c7b51aa4341e51",
-  "releaseNotes": "Обновление BotStats Android 0.1.10"
+  "sha256": "08df87571615e877064b105c3837c82716812fa943b9165c4090351a9127782e",
+  "releaseNotes": "Обновление BotStats Android 0.1.11"
 }
