@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 19,
-  "version": "0.1.18",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.18/BotStats-0.1.18-arm64.apk",
+  "versionCode": 20,
+  "version": "0.1.19",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.19/BotStats-0.1.19-arm64.apk",
   "size": 16528888,
-  "sha256": "4af368c76b8082a123db7cca9158055e14311733cde3ba26509341d653b0df40",
-  "releaseNotes": "Проводник ВМ в EFF через BotStats 1.0.1.314 и ретранслятор 1.0.1. Выбор папок, EXE и скриптов, поиск файла запуска перед ShaderTrainer и закрытие уведомлений томов."
+  "sha256": "51837247cb69425bccbbb5c1946c9917416ca77b75ef4a7ef2919984b1e1471d",
+  "releaseNotes": "Общая учётная запись SMB для тестов на домашних ПК. Очередь создания инструкций EFF с прогрессом и отменой ожидающих заданий. Выбор папки сохранений на ВМ. Кнопки проводника со значками."
 }
