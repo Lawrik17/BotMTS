@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 20,
-  "version": "0.1.19",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.19/BotStats-0.1.19-arm64.apk",
+  "versionCode": 21,
+  "version": "0.1.20",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.20/BotStats-0.1.20-arm64.apk",
   "size": 16528888,
-  "sha256": "51837247cb69425bccbbb5c1946c9917416ca77b75ef4a7ef2919984b1e1471d",
-  "releaseNotes": "Общая учётная запись SMB для тестов на домашних ПК. Очередь создания инструкций EFF с прогрессом и отменой ожидающих заданий. Выбор папки сохранений на ВМ. Кнопки проводника со значками."
+  "sha256": "2d0b9bb9381568017b73bf7c609cd88b2ad9a9fc958b4b29f84a221c2948bddf",
+  "releaseNotes": "В проводнике ВМ можно открыть диск C и ввести путь к папке. Для теста игры отображаются домашние ПК в сети BotStats. Рекомендации МТС учитывают профиль Windows на ВМ."
 }
