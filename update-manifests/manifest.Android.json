@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 21,
-  "version": "0.1.20",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.20/BotStats-0.1.20-arm64.apk",
-  "size": 16528888,
-  "sha256": "2d0b9bb9381568017b73bf7c609cd88b2ad9a9fc958b4b29f84a221c2948bddf",
-  "releaseNotes": "В проводнике ВМ можно открыть диск C и ввести путь к папке. Для теста игры отображаются домашние ПК в сети BotStats. Рекомендации МТС учитывают профиль Windows на ВМ."
+  "versionCode": 22,
+  "version": "0.1.21",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.21/BotStats-0.1.21-arm64.apk",
+  "size": 16545272,
+  "sha256": "dda427deacd592d81f33cdff7f2eb95b6f865d842f35d43fcb7f0c18a4ac0c66",
+  "releaseNotes": "Новый раздел «Автоматизация EFF». Можно подтверждать или пропускать версии игр, следить за загрузкой и развёртыванием на ВМ, останавливать и продолжать задания."
 }
