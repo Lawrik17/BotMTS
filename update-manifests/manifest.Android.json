@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 17,
-  "version": "0.1.16",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.16/BotStats-0.1.16-arm64.apk",
-  "size": 16365048,
-  "sha256": "66c9d1fe23a6269605e03aed223a46783da916983069d19a518232a37d5ebfb6",
-  "releaseNotes": "В «Ещё» закреплены вкладки и добавлено переключение свайпом. В разделе определения IP можно проверить Keenetic и посмотреть журнал за выбранный период. Обновлены поиск и фильтры, экраны игр, майнинга и отчёты Kryptex. В «Обслуживании» видны этапы обновления и пересоздания клонов, а также состояние виртуального диска iSCSI."
+  "versionCode": 18,
+  "version": "0.1.17",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.17/BotStats-0.1.17-arm64.apk",
+  "size": 16512504,
+  "sha256": "baf3a92d920939d14dfeec4edf0f40d4b6fc2f3267545317a33fcf39793ba74a",
+  "releaseNotes": "В «Управлении EFF» появились менеджер инструкций, настройки ретранслятора и редактор ShaderTrainer. Поддержаны тест игры и запись через удалённый стол. В Kryptex и на карточках домашних ПК хешрейт отображается с единицами измерения. Для новых функций EFF нужен BotStatsMTS 1.0.1.313."
 }
