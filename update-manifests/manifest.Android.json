@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 18,
-  "version": "0.1.17",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.17/BotStats-0.1.17-arm64.apk",
-  "size": 16512504,
-  "sha256": "baf3a92d920939d14dfeec4edf0f40d4b6fc2f3267545317a33fcf39793ba74a",
-  "releaseNotes": "В «Управлении EFF» появились менеджер инструкций, настройки ретранслятора и редактор ShaderTrainer. Поддержаны тест игры и запись через удалённый стол. В Kryptex и на карточках домашних ПК хешрейт отображается с единицами измерения. Для новых функций EFF нужен BotStatsMTS 1.0.1.313."
+  "versionCode": 19,
+  "version": "0.1.18",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.18/BotStats-0.1.18-arm64.apk",
+  "size": 16528888,
+  "sha256": "4af368c76b8082a123db7cca9158055e14311733cde3ba26509341d653b0df40",
+  "releaseNotes": "Проводник ВМ в EFF через BotStats 1.0.1.314 и ретранслятор 1.0.1. Выбор папок, EXE и скриптов, поиск файла запуска перед ShaderTrainer и закрытие уведомлений томов."
 }
