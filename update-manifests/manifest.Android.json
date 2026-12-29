@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 22,
-  "version": "0.1.21",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.21/BotStats-0.1.21-arm64.apk",
+  "versionCode": 23,
+  "version": "0.1.22",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.22/BotStats-0.1.22-arm64.apk",
   "size": 16545272,
-  "sha256": "dda427deacd592d81f33cdff7f2eb95b6f865d842f35d43fcb7f0c18a4ac0c66",
-  "releaseNotes": "Новый раздел «Автоматизация EFF». Можно подтверждать или пропускать версии игр, следить за загрузкой и развёртыванием на ВМ, останавливать и продолжать задания."
+  "sha256": "339939fdf38cdd834ecb65014539ef59b1e719134b7a13615eeb55da8d10bb5a",
+  "releaseNotes": "В основном сборе «Пауза» прерывает текущий проход, а «Стоп» отключает расписание и сбрасывает отсчёт. Приложение показывает состояние и время следующего запуска по данным BotStats."
 }
