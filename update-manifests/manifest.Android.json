@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 24,
-  "version": "0.1.23",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.23/BotStats-0.1.23-arm64.apk",
-  "size": 16561656,
-  "sha256": "0030243ea26344b0915f173759453228234a2cc0896c924b35a3cf32cc3efda7",
-  "releaseNotes": "В автоматизации EFF откройте «Файлы ВМ», чтобы скачать файл по ссылке, установить дополнение или распаковать архив в папку игры. В «Загрузках игр» разделы включаются отдельно."
+  "versionCode": 25,
+  "version": "0.1.24",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.24/BotStats-0.1.24-arm64.apk",
+  "size": 16578040,
+  "sha256": "17f97c2519b5aaf42059a4c6d3424fc1b83791a6d24cd05d4feea2fecbd1aa1c",
+  "releaseNotes": "В «Загрузках игр» переключатели торрентов, Steam, EA и отслеживания теперь относятся к выбранному серверу А или Б. Убраны повторы имени домашнего ПК и значка при изменении видимости на сайте."
 }
