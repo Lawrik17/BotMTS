@@ -1,0 +1,17 @@
+{
+  "appId": "ContentAgentRelay",
+  "version": "1.1.6",
+  "size": 85557064,
+  "sha256": "aa7a1801471b69d28c98bdadb72d18a5a0ad4e06eb99a79f6817871e6d971b73",
+  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/relay-v1.1.6/ContentAgentRelay.exe",
+  "fileName": "ContentAgentRelay.exe",
+  "signature": "emFq0UCGA+fSIzldUpy2rRLjfC/NtJhRkRfVkhJy991PjqxEwXtwo6+BDfplQBlQFUvwLQy04he/RiBb/rXTyWAgXSxYQUwCnt/UZIA19hitkaqATlSV/Efk++nEXDU6PxAr8b5dcMdz4xU9XS0eREOtfP1+qHQUpIZWIT2/kX/nEe+12ZLANGvv5an4cVC8tjFDbmjdExI6VNI/jyFbB7l09w5F7BD7RtDeJWB3Z7palR+me0o5dTuFxD1Tzy0wPHt6MNSWXPXLON66AoGTOSYCDZyLp/p4IzusFB+his3IizsYNTJ14b7lfqzBe9i0W9ZnBLc22Hj500dQEPPoARJkcgcz24lKbEabNo6WK0qOuF88Et/ytdy/PiqB7BksLI+Up0X9RHPJy5cmKnyjqEX8G6vqW8EfWF8Cor41OnjEzAKRZsK4t8HPIUm9jr8TegBoTJvSgxVTy1ONuHef3qn92zIAx4pTlU8gu8nDeoUKFE0Bx27XX7zQDOOrGwfH",
+  "releaseNotes": "Добавлено автообновление с GitHub. Ретранслятор ждёт завершения заданий, проверяет подпись новой версии и возвращает предыдущую, если новая не запустилась.",
+  "files": [
+    {
+      "path": "ContentAgentRelay.exe",
+      "sha256": "aa7a1801471b69d28c98bdadb72d18a5a0ad4e06eb99a79f6817871e6d971b73",
+      "size": 85557064
+    }
+  ]
+}
