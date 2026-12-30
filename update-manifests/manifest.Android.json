@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 25,
-  "version": "0.1.24",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.24/BotStats-0.1.24-arm64.apk",
+  "versionCode": 26,
+  "version": "0.1.25",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.25/BotStats-0.1.25-arm64.apk",
   "size": 16578040,
-  "sha256": "17f97c2519b5aaf42059a4c6d3424fc1b83791a6d24cd05d4feea2fecbd1aa1c",
-  "releaseNotes": "В «Загрузках игр» переключатели торрентов, Steam, EA и отслеживания теперь относятся к выбранному серверу А или Б. Убраны повторы имени домашнего ПК и значка при изменении видимости на сайте."
+  "sha256": "78c8265e05cabd01cea450d2e3132d2fe44b95ea602f840168f701c4f829e9cf",
+  "releaseNotes": "В EFF и ShaderTrainer видно, какие домашние ПК заняты тестом или администратором. Список обновляется без потери позиции и не меняет выбранный ПК. При временной недоступности удалённого стола приложение повторяет подключение, пока открыто окно."
 }
