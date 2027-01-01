@@ -1,21 +1,21 @@
 {
   "appId": "6D6X6",
-  "version": "2.5.329.0",
+  "version": "2.5.330.0",
   "minimumVersion": "0.0.0.0",
-  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261230-6d6x-2.5.329.0/6D6X6-2.5.329.0-win-x64-selfcontained.zip",
-  "updaterUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20261230-6d6x-2.5.329.0/Updater.exe",
-  "sha256": "1d9962f72b7b032bec7a2491d32d699dd7cf121eed2f576ffb2f68d5c5afb450",
+  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20270102-botstats-1.0.1.324-admin-0.0.0.309-6d6x-2.5.330.0/6D6X6-2.5.330.0-win-x64-selfcontained.zip",
+  "updaterUrl": "https://github.com/Lawrik17/BotMTS/releases/download/coordinated-20270102-botstats-1.0.1.324-admin-0.0.0.309-6d6x-2.5.330.0/Updater.exe",
+  "sha256": "5e61f5dd361b2e96befc5d851c26343953d59261d7a68a368b60a71763d73287",
   "nativeV2Sha256": "e0046ca11cf3f277b425137724105c05cc1fbfa5e9e1deeb3f4f5703c2a4b20d",
   "nativeV2Abi": "2.6",
-  "releaseNotes": "Исправлено восстановление повреждённых файлов лаунчера при обновлении домашнего ПК. Автономный Updater.exe включён в архив и доступен отдельно для повторной установки.",
+  "releaseNotes": "Обновлены главное окно, задачи, журнал и автовход на домашнем ПК. Все 39 настроек собраны в пяти группах.",
   "files": [
     {
       "path": "6D6X6.deps.json",
-      "sha256": "59c3bd0b388661166dcb00c57e3ca734c38d7506e871df212ed1981a602aa9d0"
+      "sha256": "55f317d408956ae02848a74555db3173f1de22d6e6f9e7869793808e37b15041"
     },
     {
       "path": "6D6X6.dll",
-      "sha256": "2582df681a5b074b2100c596cbe825b328ca24671b07ba2414ad2e47cb628eb4"
+      "sha256": "216ff0b7049fbb7d622d923a6c59b4828e9c1f756e9ad7062b3186b003c7b705"
     },
     {
       "path": "6D6X6.dll.config",
@@ -23,11 +23,11 @@
     },
     {
       "path": "6D6X6.exe",
-      "sha256": "c5446093769a89d1e38997d49021ce074318849f83055d47f770603267b07222"
+      "sha256": "0d6f27d13babd0abe570983bccd282d540197807212b742866fc94076ed56362"
     },
     {
       "path": "6D6X6.pdb",
-      "sha256": "55ca4c85f8d11d202226e8697d08cd96e0cebd794ba02079d90814df3f893f9b"
+      "sha256": "a1a6b4d55c3ec9cac82289a9f5eeb79a87f6e53a15ed4c7e9c4b412ae0a6b0ad"
     },
     {
       "path": "6D6X6.runtimeconfig.json",
@@ -55,7 +55,7 @@
     },
     {
       "path": "Apps/7zp.exe",
-      "sha256": "d57b43d9e292a987ee721f34c461909c95161203fd20171e66c071f45b9e141e"
+      "sha256": "84466f36320da31dc006e1719ccdb7fc7d6ee7ca2318ad158e794d1831ab7fb7"
     },
     {
       "path": "Apps/7zp.exe.config",
@@ -79,7 +79,7 @@
     },
     {
       "path": "Apps/CloseMTS.exe",
-      "sha256": "9ec053cc6da3fecb42d0b61135c8edcad876d36af80e9610461dcec62d24a17e"
+      "sha256": "03f9e22c8c0de4ef2fe5ad87f8dc73b468b9a56c2baba32f8191f9d0795b8506"
     },
     {
       "path": "Apps/CloseMTS.exe.config",
@@ -103,7 +103,7 @@
     },
     {
       "path": "Apps/Defender.exe",
-      "sha256": "d57b43d9e292a987ee721f34c461909c95161203fd20171e66c071f45b9e141e"
+      "sha256": "84466f36320da31dc006e1719ccdb7fc7d6ee7ca2318ad158e794d1831ab7fb7"
     },
     {
       "path": "Apps/Defender.exe.config",
@@ -131,7 +131,7 @@
     },
     {
       "path": "Apps/DefenderOffOn.exe",
-      "sha256": "d57b43d9e292a987ee721f34c461909c95161203fd20171e66c071f45b9e141e"
+      "sha256": "84466f36320da31dc006e1719ccdb7fc7d6ee7ca2318ad158e794d1831ab7fb7"
     },
     {
       "path": "Apps/DefenderOffOn.exe.config",
@@ -159,7 +159,7 @@
     },
     {
       "path": "Apps/DefenderOnOff.exe",
-      "sha256": "d57b43d9e292a987ee721f34c461909c95161203fd20171e66c071f45b9e141e"
+      "sha256": "84466f36320da31dc006e1719ccdb7fc7d6ee7ca2318ad158e794d1831ab7fb7"
     },
     {
       "path": "Apps/DefenderOnOff.exe.config",
@@ -303,7 +303,7 @@
     },
     {
       "path": "Apps/UpdateApp.exe",
-      "sha256": "d57b43d9e292a987ee721f34c461909c95161203fd20171e66c071f45b9e141e"
+      "sha256": "84466f36320da31dc006e1719ccdb7fc7d6ee7ca2318ad158e794d1831ab7fb7"
     },
     {
       "path": "Apps/UpdateApp.exe.config",
@@ -331,7 +331,7 @@
     },
     {
       "path": "Apps/UpdateBS.exe",
-      "sha256": "d57b43d9e292a987ee721f34c461909c95161203fd20171e66c071f45b9e141e"
+      "sha256": "84466f36320da31dc006e1719ccdb7fc7d6ee7ca2318ad158e794d1831ab7fb7"
     },
     {
       "path": "Apps/UpdateBS.exe.config",
@@ -359,7 +359,7 @@
     },
     {
       "path": "Apps/UpdateBot.exe",
-      "sha256": "d57b43d9e292a987ee721f34c461909c95161203fd20171e66c071f45b9e141e"
+      "sha256": "84466f36320da31dc006e1719ccdb7fc7d6ee7ca2318ad158e794d1831ab7fb7"
     },
     {
       "path": "Apps/UpdateBot.exe.config",
@@ -379,7 +379,7 @@
     },
     {
       "path": "Apps/Updater.exe",
-      "sha256": "e3884121499fd2c9bfcbcb743ff1067c4d6421986dc8d48aeb4c2a402bb246e8"
+      "sha256": "ccd0802e7ab785d92c231f3e38166b4d21412a0544d5ae17622b53a697b6465f"
     },
     {
       "path": "Apps/Updater.runtimeconfig.json",
@@ -399,7 +399,7 @@
     },
     {
       "path": "Apps/dexc.exe",
-      "sha256": "d57b43d9e292a987ee721f34c461909c95161203fd20171e66c071f45b9e141e"
+      "sha256": "84466f36320da31dc006e1719ccdb7fc7d6ee7ca2318ad158e794d1831ab7fb7"
     },
     {
       "path": "Apps/dexc.exe.config",
@@ -439,7 +439,7 @@
     },
     {
       "path": "Apps/win-x64/7zp.exe",
-      "sha256": "ba967c6c1b4cd157822ad22019c0d8ec07f12c03fd56de338058dcf39a3fd004"
+      "sha256": "1361192441d884fea47ffd05672c67ccb616bab3fd94dc5876aaa56bc162c753"
     },
     {
       "path": "Apps/win-x64/7zp.runtimeconfig.json",
@@ -467,7 +467,7 @@
     },
     {
       "path": "Apps/win-x64/Defender.exe",
-      "sha256": "fe5b16f2640ceb3041b09b8740d7273b2651a17d0cfe8555f9b5e93461faf897"
+      "sha256": "eff8d4071473f95f1c1e1549be16286132e20292a6f12f177c97e0e8b133ed16"
     },
     {
       "path": "Apps/win-x64/Defender.runtimeconfig.json",
@@ -487,7 +487,7 @@
     },
     {
       "path": "Apps/win-x64/DefenderOffOn.exe",
-      "sha256": "2d398b7591b71ebbb452d6f898918359c333b6a76901eba5de2f6287b892e88f"
+      "sha256": "feeb8e445583385348671801c58054fef9790924d3894818c88fe4d26212d4b2"
     },
     {
       "path": "Apps/win-x64/DefenderOffOn.runtimeconfig.json",
@@ -507,7 +507,7 @@
     },
     {
       "path": "Apps/win-x64/DefenderOnOff.exe",
-      "sha256": "3e7619dc6a8c843b6e5d601820db0923eaca6fb0cc05cefaebaf46951267f044"
+      "sha256": "885231617378a6ff8cebaa1c5610e2ab2a38a21b97283a7a3ed71ac8e64b65c9"
     },
     {
       "path": "Apps/win-x64/DefenderOnOff.runtimeconfig.json",
@@ -1411,7 +1411,7 @@
     },
     {
       "path": "Apps/win-x64/UpdateApp.exe",
-      "sha256": "07f245564f9b24b4511f756d1362d6d89122d43f6dbc33c80a5c82406b94c455"
+      "sha256": "d1a6c44a3cb09b8f68fc54d25af5e9048cd92ee58e16ab003821f11bded231ff"
     },
     {
       "path": "Apps/win-x64/UpdateApp.runtimeconfig.json",
@@ -1431,7 +1431,7 @@
     },
     {
       "path": "Apps/win-x64/UpdateBS.exe",
-      "sha256": "cd380e8fc6560e1b9c3560a3e7635233aea5764d8f65a547e46f8885568e9467"
+      "sha256": "a241491f2c3cf7c6e354c2136f35fe4f85002e3f3568e6ec0dde55462807738b"
     },
     {
       "path": "Apps/win-x64/UpdateBS.runtimeconfig.json",
@@ -1451,7 +1451,7 @@
     },
     {
       "path": "Apps/win-x64/UpdateBot.exe",
-      "sha256": "8f05767bd1fe3930d549b1787b5b26f24b193e23e4abd4076dcbbb4b5ffafd7a"
+      "sha256": "10906d67a126b2dda62c830dcf424c3b5ee5169f2e146e9b29fdf0ccaf042990"
     },
     {
       "path": "Apps/win-x64/UpdateBot.runtimeconfig.json",
@@ -1635,7 +1635,7 @@
     },
     {
       "path": "Apps/win-x64/dexc.exe",
-      "sha256": "0a378d1b4d88e2c0006fd7d50cdf447cf82a8d97ef6d4f715ec216ec98eca53a"
+      "sha256": "14206085c18d56867645e4601bc49c018d9f58f226bea216d91143dcd84a8498"
     },
     {
       "path": "Apps/win-x64/dexc.runtimeconfig.json",
@@ -2455,11 +2455,11 @@
     },
     {
       "path": "CommonModels.dll",
-      "sha256": "a384db50d4d22eeb942b8fd4ca8334a01fd263657e38ad4f503915844ac27b41"
+      "sha256": "7b5fa9085c73dbe72fa8b5f0390a402b7552da998d70117c484a96774c3e18de"
     },
     {
       "path": "CommonModels.pdb",
-      "sha256": "9909e8a2d6d75572a7c5fdd29b22c5af16c407c53fa89baae9a946efee2695d8"
+      "sha256": "699a97a09b70acaf32754da9b5d240bc0bc6112ceb823e584725616709ceb9d4"
     },
     {
       "path": "D3DCompiler_47_cor3.dll",
@@ -2467,11 +2467,11 @@
     },
     {
       "path": "Deployment.Core.dll",
-      "sha256": "d4ad45e902d87bd67d3a68387dd0ae8b487fadc8ef6b3824cbef8c037adcf744"
+      "sha256": "8146f31318a3bcecf58df1791ec13dc6f20f6bf43d1e452b816e15b38d90ebe0"
     },
     {
       "path": "Deployment.Core.pdb",
-      "sha256": "3ad2141a1fac59c8a0a4f59bc1b0eab8104fd348301a130b4c415d7c8d98935c"
+      "sha256": "9e0ce2163f0c7b2d970b0e685eecd830b4ccb352024a7aec4c19ed5a45dd819b"
     },
     {
       "path": "DirectWriteForwarder.dll",
@@ -2495,19 +2495,19 @@
     },
     {
       "path": "GameCatalog.Core.dll",
-      "sha256": "5c1b1ceab1237f30c0a9dcadbc48b30bff479259f719873eb9e7f5ac32d87135"
+      "sha256": "85edb52d3970cf16c4f518b4402b8eb452813ba07ed95cdb1b09ef73a10ba888"
     },
     {
       "path": "GameCatalog.Core.pdb",
-      "sha256": "bb4dcdfa02de7e2556efe1c24a7578199c638fdd6ab73e404ab0b48ab0199b56"
+      "sha256": "1e2d5699d5cd502bffa342a8430f7f04f0002af63676c54db9c39602af078890"
     },
     {
       "path": "GameDelivery.Node.dll",
-      "sha256": "5dea740515c5e02d594ec2daf39908561f1f1ce53836dc6fbc1916473c1ba466"
+      "sha256": "f3a8622f708f64494684df25eb616a6c67093d05294b133252f6d33ff34ded89"
     },
     {
       "path": "GameDelivery.Node.pdb",
-      "sha256": "ea12e817bacfeca810d6cc062b9a93b8be300e64641d92e4940ade3e04f3da63"
+      "sha256": "79dc043d01e3697c157ce35e5b60657efb74d1414ab1675aaef2273376eb774d"
     },
     {
       "path": "Hardcodet.NotifyIcon.Wpf.dll",
@@ -2655,11 +2655,11 @@
     },
     {
       "path": "Platform.Core.dll",
-      "sha256": "4b46017f174b6ffa14cfa722e53f3cf5fe36c99fa05c48351ebf7a079a072d5d"
+      "sha256": "f939fea50c11141de114be3722b0c8281f298d6e7e6c306e04c114f076343c10"
     },
     {
       "path": "Platform.Core.pdb",
-      "sha256": "ddbd6a7cbc1824b392f5ea0a884d738910cb7089d8b7b51c1cd703bf2c8c4bd0"
+      "sha256": "fc130bc9ed44549312e8f1a2af132b9add57d4afa48ddc4ebed876aff9d2f1e1"
     },
     {
       "path": "PresentationCore.dll",
@@ -2755,7 +2755,7 @@
     },
     {
       "path": "Service/6D6X6.Service.exe",
-      "sha256": "551ddd45feb8b621ecf040e831c13aaf6b5c6540c7c8e7e76cb884cf60ac4aa1"
+      "sha256": "11aec95f9b56b2b33b9d3da2d68b8a0cae11bc67baf9480973a5a6470c306621"
     },
     {
       "path": "Service/6D6X6.Service.exe.config",
@@ -2763,7 +2763,7 @@
     },
     {
       "path": "Service/6D6X6.Service.pdb",
-      "sha256": "58af33e26c0435ce5d27bc9e24d3a6b745478f4f73ab9bee398af1608213104d"
+      "sha256": "40277f302f9ce6aef2393ae857da1f5049128bf47ea51a47193b0ea5ce5179ba"
     },
     {
       "path": "Service/BlackSharp.Core.dll",
@@ -2811,7 +2811,7 @@
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.EncoderBench.exe",
-      "sha256": "259e44c220a104a1d8530c85b58afc00053a97d2171e77d351c89764ff3ae23c"
+      "sha256": "a253e13824c402be04252427e751b7059bc53073a420eee175cd4ce40d0badc7"
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.Standard.deps.json",
@@ -2819,15 +2819,15 @@
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.Standard.dll",
-      "sha256": "8030a7b38cce268fcaa71795faf30bce6ede8fe3c9d393ea78fc5177ca14eaee"
+      "sha256": "23a44f4993b9cff423b59f33842efe275a322d8fa3c5b2234e48d68230f645c5"
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.Standard.exe",
-      "sha256": "26ca5811672904377257b3a0350fd5ffa4284981829494ccc6e8ed03961874f9"
+      "sha256": "d81395e0c18e3e065b1d20a95d8593971a036af9f1e9a5233cb54cc893516d1f"
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.Standard.pdb",
-      "sha256": "17d132797cd4019202c0c540395adbf0d2689f12faf243f012f1622eddf5abf1"
+      "sha256": "2fba9695668d0db43bc3866c6c3018ed6b902046f34194de8e6ec5fdf7cc283c"
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.Standard.runtimeconfig.json",
@@ -2839,23 +2839,23 @@
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.dll",
-      "sha256": "24aba67515f9ad35c9ae5320cb0367741062fd8c0edb26e23bb99df8ebfe01fe"
+      "sha256": "df4723ffdb70590cd2ae402b5e95d5dbb5952708df3a11d9fc6e328fc8de46c3"
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.exe",
-      "sha256": "7c11daa0e434bf0baa19a7da26042cd814594b751a75c81b136c7917fefa7da4"
+      "sha256": "9ee493bafca592059001827a62a63f985c17f38727c720c133419faec99e67e8"
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.files.p7s",
-      "sha256": "5d3abfcea4019a3aa1527a7c047a590ce107e525a927f7a3691421ff65da76ad"
+      "sha256": "932fa7f684eef5ec8717ace014fafb212654c11b61660d4c8f721831a4191c2c"
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.files.sha256",
-      "sha256": "8fe996a0c55e8d71409c928358c34ff0813ca67c43158b2f47e779bd95993521"
+      "sha256": "471b3d40e455a0c4f2938733576dd1a33f9edcdaa9d5d71080601a3699d34d87"
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.pdb",
-      "sha256": "86990ff61bb03cd4964664868055ce264d42b0fb2f080f32fdc779ad293f1e64"
+      "sha256": "e288d14cda4948d93a617d6c92b5345724835218e7b58940ebf965401909fd37"
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.Host.runtimeconfig.json",
@@ -2863,11 +2863,11 @@
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.NativeV2.Managed.dll",
-      "sha256": "781338cd4bfc5f92e1e98c8d97f9c7baab8a1f221b307da45908c8c86a88710e"
+      "sha256": "df59a5020af139e6388857812323ec655671a0d8ab08650f4063d8ab121eaab6"
     },
     {
       "path": "Service/GameRemote.Host/GameRemote.NativeV2.Managed.pdb",
-      "sha256": "a6f6e97e3cc6807464eb5b69e92625e5cb422f7e428811b88fceeb5934382f90"
+      "sha256": "78febde905e3bdbb6414a8c384118fc77c8a270ba60f438fb2f913ba08bbd937"
     },
     {
       "path": "Service/GameRemote.Host/Makaretu.Dns.Multicast.dll",
@@ -3139,7 +3139,7 @@
     },
     {
       "path": "Service/GameRemote.Host/ShaderTrainer.Core.dll",
-      "sha256": "c9ec74863806654369dd718d5f2e64f0f8bac02f41aedb7a4b05827485385dd5"
+      "sha256": "044fd7111cec5316c490744e4ace3acbb8a92f25c1bfbfd457b64b17121ea804"
     },
     {
       "path": "Service/GameRemote.Host/SharpGen.Runtime.COM.dll",
@@ -3978,488 +3978,12 @@
       "sha256": "b24fd57ec86913ea7364fe7cc981946d7d45a23d9868530bff394da84557b71b"
     },
     {
-      "path": "Service/GameRemote.Host/cs/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "234b02c0921d5dd842f150746c74786b62a74a8d7d1bedc372c14a8df3688da9"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/PresentationCore.resources.dll",
-      "sha256": "a4abf60aecb415e9bc9ff86c610ada254d6be512b201ef7aedc70bbbc367d1e9"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/PresentationFramework.resources.dll",
-      "sha256": "21c48e437976af05fa5b941167868b97ae21f3e6d6b68193f66f8b6f6b3e6b5f"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/PresentationUI.resources.dll",
-      "sha256": "5c2a4e6dd8cce15117b8b945d80af8972751fa1a86d0fb6a46077d1d315b5a1e"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/ReachFramework.resources.dll",
-      "sha256": "faeef94db490bd62941dcfcc0623475a4acd0c55bfe43105de01f78b5de65840"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "07c43ade661039a2b3e3088fa2952a58d79d2c43e84b015873e80da54e8ab64b"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/System.Windows.Forms.Design.resources.dll",
-      "sha256": "45e0757c200680922ea75d8ff10c067a33d53f88ba6fb7ff6bf615ccfbc48011"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "879d0edd3e516cfc3ad8b25b4d72917cf041fd253b6681547b065c0428f5bcd0"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/System.Windows.Forms.resources.dll",
-      "sha256": "c1544bcf07df78a174951269325a2ba2e9ad415bbf7e86d10e2ee182d1483130"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "ed020bf2149a04c93e6b793aceb08f49171a50eec3cd75c617fda96a16c0dd84"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/System.Xaml.resources.dll",
-      "sha256": "743272682eefc6d5dfcd04e4713e35e283e7fcfbea0d7778ce156b0c3a609239"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/UIAutomationClient.resources.dll",
-      "sha256": "f7cbd8830e0e2c912f1cbe2cca80f7f04b22b921012e2a8a37f89d84e2142d5a"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "4b8a3bbd89cb882b03e6894d2ecf9a7e7f390fcd251e61f70fd443ab9109b828"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/UIAutomationProvider.resources.dll",
-      "sha256": "e38358e23a2536be5e13b2c58825e46496254a65e1d34254bc3accbd7c3c4db7"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/UIAutomationTypes.resources.dll",
-      "sha256": "514667b9de42178a7826c175729a2fd1868ec1d551d4454acd941482eb48f4c2"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/WindowsBase.resources.dll",
-      "sha256": "24a8be668fc14f68031ae2eec80a0ef86ef8d6e4c49a144d769ea0b5de7fc428"
-    },
-    {
-      "path": "Service/GameRemote.Host/cs/WindowsFormsIntegration.resources.dll",
-      "sha256": "2875d6b2934c7aa14bad9e2244bebd81b0d3607990d51fe1490417a260062468"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "c2fb53d0ed5c02cead96b0d1cc496598158b22e2454eb8c885b4456aa36cab6f"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/PresentationCore.resources.dll",
-      "sha256": "3b265b930ef99386b632b4b55cbb964d29771abc7713096852a29456a04eebc9"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/PresentationFramework.resources.dll",
-      "sha256": "b8a331c43a9381cda29c49385ab73363d7642aec63d880cd949b7d095bdb4910"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/PresentationUI.resources.dll",
-      "sha256": "d87b0327ba2b98557d06df81cad2ef2f7b41dbc542d861ab82434f1ab2d81200"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/ReachFramework.resources.dll",
-      "sha256": "4dc311ee531b1c786b770f6c1b262b592e30e65f0333cdf8d201867444ef646c"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "2455dffc076c7f0699ecee0c518d9ba82257f47eefa63cc124f640ef28222cbd"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/System.Windows.Forms.Design.resources.dll",
-      "sha256": "f5c8bac7c9e7816dbcb4259ad9f74fd838cb19116320a1fddd05b062fb574dd8"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "9f60d58b5167f73df8db508546b8f0f37d2918b0eccb50b9b3600047b5617bb1"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/System.Windows.Forms.resources.dll",
-      "sha256": "cef19c1fb6a2bf1fe00ba331c1a7481fc18e3b13fa0e089182a0beb691e5545a"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "a7a710fda81d23a409b0ed27e8e391002644478d774d818c4bdb92e3ed9c39db"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/System.Xaml.resources.dll",
-      "sha256": "2bb26432d0388ce85f653456aea04dc2729af8db8381ea4985875895061465b8"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/UIAutomationClient.resources.dll",
-      "sha256": "cba7e0a04f7e473a7722a95d6a291f97a636473a969fd815490c472cb9d560ff"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "d1f207a8c55f6f20b64ab42a668ba8230f56fdab4ebec982029e90a30e87e5e8"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/UIAutomationProvider.resources.dll",
-      "sha256": "8c231dc3e0a950e207662a8076fd2600a361abf5353dfe3a3ecdd8e69c1b5ecc"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/UIAutomationTypes.resources.dll",
-      "sha256": "8d7c045ef96bf53ed8fd16861b1ed44e09b8c7c5babd53487afb30c37425aba7"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/WindowsBase.resources.dll",
-      "sha256": "5d314c117ce32d39fa4cf5b9f8adb558b2d97c6c34a12f0ce00a985e62434997"
-    },
-    {
-      "path": "Service/GameRemote.Host/de/WindowsFormsIntegration.resources.dll",
-      "sha256": "491da52190169bd034975e76c81d1a92f01b4b99e95e63b62f6198e10f589288"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "53578beecb8fb12f3407c88e2f66808da8433d04b157c26ca68a1a2850d8b147"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/PresentationCore.resources.dll",
-      "sha256": "acaca037b6b61c5dbd499854a2c4b7ab9ff20700fcabede6049c489633d81153"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/PresentationFramework.resources.dll",
-      "sha256": "ddbd06f1b4ead097c752db1c364ce30c983ac73585c3183809a57f912d38f7ee"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/PresentationUI.resources.dll",
-      "sha256": "dfc65c47a057cf76751ff8542ebe9930f107557dc842c56f32c1194071cbfad0"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/ReachFramework.resources.dll",
-      "sha256": "bfedab2783cdd3baf61bc5f2983f952aea7eaf06302fcec41c6babe469ef798d"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "dac1c429b13c314f3a0734906ec76cfcfd0f057a636e118897ba2a7878f72fea"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/System.Windows.Forms.Design.resources.dll",
-      "sha256": "92f623b12773d20585b180dba766936788f6abecfd60fe29f8d462fe394a8d96"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "dbd766e2ea697ce5f51b8ce6790be76d955e2fabef259b31b050511deedbdcba"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/System.Windows.Forms.resources.dll",
-      "sha256": "8781ee6c2bc26f5c0e8d7b5b0ba9ca8bbf4f24663ac8f7285797ba387e52bc4a"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "0e8cd0f5852a7959fafd9fbe2292de5ff3efd456c5056dcda10ede1be2ff689c"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/System.Xaml.resources.dll",
-      "sha256": "96476029da6c447632f18fc822f8b159c794703310688a01782b091025f3ab47"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/UIAutomationClient.resources.dll",
-      "sha256": "a741c4065a7f7deb0cd227bd7bdb9f76471421b8e4d9b367c429a6ecbcc15d24"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "32c2755e5094fa43d9b0b9923ac3b2cabe3faea9a399aa74b49a5418981eba14"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/UIAutomationProvider.resources.dll",
-      "sha256": "10a59c86de3615758cd0b58c8d4d636dbb8d850c20ef7b5e1338c43dace7718a"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/UIAutomationTypes.resources.dll",
-      "sha256": "b864074f2f22e4a50c1a61539d886a8a47dd2c2e555f3f2f4c3d4d7d1cdc40a5"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/WindowsBase.resources.dll",
-      "sha256": "975d37c6b9935debb163da4f63ad4cc9c4c4e06515964ed07c5d75aad7035bd0"
-    },
-    {
-      "path": "Service/GameRemote.Host/es/WindowsFormsIntegration.resources.dll",
-      "sha256": "13e851c6268a03c1dfb235fd2a6e10a4ee5be111c0a4909ac07f8119174e26f2"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "8678d1a1299d20642055b74a8e5a44dc62ae8ef1854ae6df2ad7714dfd7bbcc2"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/PresentationCore.resources.dll",
-      "sha256": "c81a21127232561a3f751fd19bd5d95069043106ab56567e0ce0136c3398af91"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/PresentationFramework.resources.dll",
-      "sha256": "2eaf5c33ba68c4c453835ee9d3d29f9597dbee470f2acf03cd4c9f0ea6523b4e"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/PresentationUI.resources.dll",
-      "sha256": "a3eea22285ecd801e49d880f4bb5a6773cddb12f79f5067feee5c9aad438c41a"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/ReachFramework.resources.dll",
-      "sha256": "6c0904eea7d292c5ff39ae631b79221b4592408197cd8c23d227e22ec2c08014"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "5cf5b438508107a002db715024fb33cde88741f2479ab48f551445ec5615e79d"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/System.Windows.Forms.Design.resources.dll",
-      "sha256": "b592e5e6aee9dc9537644ab67892454bfd06e2b04ad068a2d1bc30b3d4b475f7"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "da2a5860bb0b7a9606929b0124a8f594869feeb926f581807fcce7133c2f6be3"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/System.Windows.Forms.resources.dll",
-      "sha256": "92b230ab00171de7422fa2aa31a5db4c2306ccc8cb27ee09a382527078a83458"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "c78e8b760abf4be088ebaefdd7abf9148d05b59860ae1faf59210999002ff401"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/System.Xaml.resources.dll",
-      "sha256": "cfe10984552d3879fd74f662106fb77bcf0ae9372303139814b05f5504c385dd"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/UIAutomationClient.resources.dll",
-      "sha256": "ba93a54f1e100a889a239970d5cec1765b067478ebefadbfe0a2c4fcb8092be9"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "396c651f17cd4e6406ff7a3662ed3dbea24b461e97c55a6fcd6d9359876b3786"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/UIAutomationProvider.resources.dll",
-      "sha256": "7f106837b27bd1757a455e5610570c7ae087a27d508559e18fbb33ab59ebc7db"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/UIAutomationTypes.resources.dll",
-      "sha256": "88d8bfee5677aa39e88cc0dbc554b49b05369dce01ea32d3fc3a96c47672472c"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/WindowsBase.resources.dll",
-      "sha256": "ae98e55d3415d1942fb3ac5483c51b0adbbefb1512f83c1ddb8bf2adc4796238"
-    },
-    {
-      "path": "Service/GameRemote.Host/fr/WindowsFormsIntegration.resources.dll",
-      "sha256": "e70dbe710eaee1ccb4647c51c427a4a4c1787179de3d84276dab96c4809bf61b"
-    },
-    {
       "path": "Service/GameRemote.Host/hostfxr.dll",
       "sha256": "130a3656b07a317f859d542c0f11339f3d0ba4198169853781a3fc04ed64c907"
     },
     {
       "path": "Service/GameRemote.Host/hostpolicy.dll",
       "sha256": "65d61078b6b97884ad09aa12da97d96f50f7d98e6d163c926ae199f9bb58a3ce"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "1c4d38071a09f5e5fe6fe069befa6af29b0b6b0469416e2c82f0f479ef3fef4f"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/PresentationCore.resources.dll",
-      "sha256": "d39b946ac0b58f822c98498719e88b500d24398aeaf22a4ff5015c6a421ddcff"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/PresentationFramework.resources.dll",
-      "sha256": "28bc6e945deaf3db473a771f75b8848a446b3275e2bd8c9fbe57dce74d92e855"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/PresentationUI.resources.dll",
-      "sha256": "9be10fd7b81112cf83097493aa440b53044af4217b596bc7747b5cfa68c73917"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/ReachFramework.resources.dll",
-      "sha256": "fd73acb018af2a07a72fc191c6fb05ee961cda3071473fa2e2002918e361a189"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "7687a88a17e5b90a760eb46f6b841ea41acad37679fc25ee1214f9c5c1fa2f73"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/System.Windows.Forms.Design.resources.dll",
-      "sha256": "78f0ad982dfc53400095806596517fd0400471a74508583ffcd19b4547a428eb"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "49b15d7fa1cbbef3b5f13b3bd154ed2962ed46bb25c9fe2f80c999d050bec2a1"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/System.Windows.Forms.resources.dll",
-      "sha256": "f6279abc2df21ebb550dd72d7042621d8a612c381a9189574022586d1a38d07c"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "494d862307b6a77b284767cede680f9702cdecea42fd17a9833dbd255e6108a6"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/System.Xaml.resources.dll",
-      "sha256": "5b0f1d3af37a785fa5e388d8295c075008721b03083f01577e4ab56c2d739925"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/UIAutomationClient.resources.dll",
-      "sha256": "0722c2f2741783a2cdff3c30880dfb24a1190593d5e627b131221befca1b0941"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "8f5089f347e43c076100d06470f5345036fcc6b15824986b705fb5f449bbdfb1"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/UIAutomationProvider.resources.dll",
-      "sha256": "7415ed22ecccac19243893d33172a59fa980d7069eff3835c6ba55091bd855ae"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/UIAutomationTypes.resources.dll",
-      "sha256": "75c43ae421bb5847ebc1771d384c17cbf2d0768b1b79dc5b7de962f5241436ac"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/WindowsBase.resources.dll",
-      "sha256": "d280b34b98bf7b792893a2a028bb01f54214285f33f12a083069912611d0c560"
-    },
-    {
-      "path": "Service/GameRemote.Host/it/WindowsFormsIntegration.resources.dll",
-      "sha256": "7fbb8341b6e86df3d443293265898f9d930115e97e395e5197b07eefa04f78a4"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "0d12addc30045d7a729973ab67da707640b9b970122783fc0281fc53322fa4e4"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/PresentationCore.resources.dll",
-      "sha256": "5ae3a22983dd208e356818768096a4435408d5b2f3c252e5425b0e8dc993af5a"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/PresentationFramework.resources.dll",
-      "sha256": "8e047c524a4a5c0d9d1746efe3bf899a4f360c6cb6a2e730c6e224fc4e6797d1"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/PresentationUI.resources.dll",
-      "sha256": "345da79fafc5107a7a20e2200492be5affbfe768141f2f64de8abb94602f97d0"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/ReachFramework.resources.dll",
-      "sha256": "a50dc7d5c4abe60a7814c9d82a38be610cd2dece577ce9ffd4e56d88a7dd7094"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "7622d4a374b669986794fcae0c7dee74621a171c7f623e8361c2f09d094aefd5"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/System.Windows.Forms.Design.resources.dll",
-      "sha256": "a4516a03ba706cdbed614baf5c97aee878a85e2fd926ddeed14815db80e605bd"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "83d7ee6976efced164c78a6a1ba223ab591cbc2302ee827af9465e370998e4e7"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/System.Windows.Forms.resources.dll",
-      "sha256": "16ee8ce6ffddadd490f2d21d76971e8cc3e8813cf2334857ef6bb8e837838a94"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "0729f4b198049979c316edbb83a374c4b6ebe6640f2393ca97bf022619e90b81"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/System.Xaml.resources.dll",
-      "sha256": "5549d1eee440414ace7d071d49940baa5b73ecf278258b6ad21793646952dcda"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/UIAutomationClient.resources.dll",
-      "sha256": "4d6f3e21644d4b72b6a50468a869a3f70b04f8dc0c8a64cc85c9dcbf2e244b15"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "a19dd216052927a7ce5f9f99ec76a261caa36fa93cd05e82ecb3d339148ebda8"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/UIAutomationProvider.resources.dll",
-      "sha256": "a944ac13fec2dea8dfd22eeee5b1d36439665ec1a4b89bd14606a617775e1b46"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/UIAutomationTypes.resources.dll",
-      "sha256": "c5036edef12302796a03515e216497ceb804268ecf6b6235f7384e636488d8d9"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/WindowsBase.resources.dll",
-      "sha256": "a3931fdde8d4b512c2ab03335f9eb81edf5a45868c4165f2a5092db518d52cb1"
-    },
-    {
-      "path": "Service/GameRemote.Host/ja/WindowsFormsIntegration.resources.dll",
-      "sha256": "897f0ba2c288d702bcf1dd155db9b506ed8b37db982c11ac8ad689d27650db65"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "ea5e800d2d4a57c420dcf22e005b9f6fe287172d14f6e2998e5f63038a029571"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/PresentationCore.resources.dll",
-      "sha256": "88e4ede665ded758f67fa9322b38f6a94ce0b75064b80d7831cbb350a88d92ed"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/PresentationFramework.resources.dll",
-      "sha256": "26391e45505d16dc708468f8325732cce331dbe231892b3fd69d7569ac02612f"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/PresentationUI.resources.dll",
-      "sha256": "149a1b247174fde8e134b6d179027a03e98aaf1b12d1a48693f2ceb1a1c8a69f"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/ReachFramework.resources.dll",
-      "sha256": "20fef8186e9a3e7f704623d49da9df28b15592e97c75a735c92365875d65d5f0"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "d361db1fda7b31e67bee4303697d5d29c6be89e0419660552ce59dc3e1ba52ff"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/System.Windows.Forms.Design.resources.dll",
-      "sha256": "89e5541679999be39da781cd8ef35a618e2b474db0d4deb577b58ffec218205d"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "ec495b608cd06f4d3c5ff398bd878f2835a0369ebfdc1c8717ca4a348338e482"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/System.Windows.Forms.resources.dll",
-      "sha256": "94cf7d9ef64b1da9af14849f9d914c1a41b0b5dc53275a1e8965b6f9a79b47af"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "abe19450c3f25709249185fc923496a9e90fc14978562e88b1327eb28c993c4a"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/System.Xaml.resources.dll",
-      "sha256": "b2617fc499c9296d3b72afc6ae01286fd801129fa5e884abeeb34eb7b51653f0"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/UIAutomationClient.resources.dll",
-      "sha256": "7e7310ef28709e90f4ed36e46db70531ce975045f1922fff2c1fceca6649321a"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "eeb1b5f23c8992894e05cbb11496295a673c50d8b38c4698e28f5da697a582ab"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/UIAutomationProvider.resources.dll",
-      "sha256": "add9c18bd97db5d67d31839f7bd028e5cdaafee4197a1b2942bd4b3a3d38b73c"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/UIAutomationTypes.resources.dll",
-      "sha256": "7dd91064779552147441be14284802e3c189b96afc5f68e99922539fc35be8ce"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/WindowsBase.resources.dll",
-      "sha256": "22adce7fb1a398887cd7be08a020a315518b6eb88b4e30e6a0a6040fca64b81c"
-    },
-    {
-      "path": "Service/GameRemote.Host/ko/WindowsFormsIntegration.resources.dll",
-      "sha256": "63b4b807ca756a38132280c91fc9ce10b2975324e393202c2e129099b22fb73d"
     },
     {
       "path": "Service/GameRemote.Host/mscordaccore.dll",
@@ -4488,142 +4012,6 @@
     {
       "path": "Service/GameRemote.Host/netstandard.dll",
       "sha256": "f56c741cc18d17cb031a9cdeb3de3c4662cf80cb65f434dca5df328ac682c5c1"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "ac6dcf25910fa436d3cb7e0f5bc0832fba6806912b0cc1078b9319b9f07f47f3"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/PresentationCore.resources.dll",
-      "sha256": "5a7ca71a7a19a4161fd32371236678b9f36aa753fb02ceaf9b71020bdd4c974c"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/PresentationFramework.resources.dll",
-      "sha256": "a61976c56327f2831dc9df65cf38ec961267799c6f1d2a02765d439907f64bae"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/PresentationUI.resources.dll",
-      "sha256": "180cdf536e24a6db8d3f39699b0da463602150f583a292c7d70da7f3ef7b8e27"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/ReachFramework.resources.dll",
-      "sha256": "07b51ee4c31e98d3b2496899660e94ac4fccb510ab5a0cd40417034faf098011"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "dd5b309f2ecb452b93a5215593f40bf7c56855e146fbefd5c0f493ba2a5c5910"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/System.Windows.Forms.Design.resources.dll",
-      "sha256": "44b6e9873a695ff18fda8ba2daa21e7c210cab304e6c67f9ec092e69582e3415"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "88abbf749b10c555753b22f53d2e0e2af5729dfa4745a09ecc1b38e11d601f10"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/System.Windows.Forms.resources.dll",
-      "sha256": "fdf4a10b30387750b6d08b9b050a6a166f03054a29a4ad3599674158b547c5d7"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "303f9138526e26a9b163c434b51e2dfb99f96e16d491f6bf2c4b9924dfc469df"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/System.Xaml.resources.dll",
-      "sha256": "91a98bd74da15e84f11ead5327e4273e22fec510e85f7237554721ac4ab0eb1a"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/UIAutomationClient.resources.dll",
-      "sha256": "74ae898f126befd2df1ca7268870223323e06da4f101dabcd6ca068a1f4c32ed"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "40e71048e663089362f4d910a72ed2cbc4dc686be5deec73ff1227a1d7eeb133"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/UIAutomationProvider.resources.dll",
-      "sha256": "6173a5813203eca0f888518a481a4182200bfa492c384bcd618717bc5a330cc2"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/UIAutomationTypes.resources.dll",
-      "sha256": "410fdb4f34ab690c45e732637ccb1353b6808ec1a9d27738792626d6bb0fa2e3"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/WindowsBase.resources.dll",
-      "sha256": "671d896ef2ded3343e579c38e00edbaff72244c80f19f9f5ce873b4afc841f64"
-    },
-    {
-      "path": "Service/GameRemote.Host/pl/WindowsFormsIntegration.resources.dll",
-      "sha256": "84c82cb7a784b2148ebee1c5328adeaa8c8dd2c76b7a2a172434e1e7efbfc8c2"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "f5715108d4d68be1b3b318e7a1853a9e6928e45a0042e341878a2690236ced01"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/PresentationCore.resources.dll",
-      "sha256": "e4941578de3f6d6480ed6460fc7285f4f1a0557c5a152fcd7ada763d3fc30caa"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/PresentationFramework.resources.dll",
-      "sha256": "4b767cc1f712c3c620637b3033cbcb58d982721131f8ffa68638593b352225d0"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/PresentationUI.resources.dll",
-      "sha256": "f0b86af69d7c202a85347c09ac65efecbd32dd21a7a0ac184d5ed5e8d4cb55d4"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/ReachFramework.resources.dll",
-      "sha256": "a6e2151a3b534bed84f2d5bea6570c13b213f9e32fe36a51d79a0e46155e0ed9"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "dd5a5090eddfa12b666eb30b19fa872d1fe41537fd451aed4dbfc7c4a93acf95"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/System.Windows.Forms.Design.resources.dll",
-      "sha256": "fe4146475fe189e4e53a88a0e7d76bd89754c0acc0042ea4370feb43c7c6312e"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "5bace635761b1ed11046213d673c94d347cee2360f7180d3ff310567df6eec9d"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/System.Windows.Forms.resources.dll",
-      "sha256": "8f8a2f1c7d5002bb11fecb370ccec495ed0cfe39e6eac810d724fa35bace1aba"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "8a667566dd1fea5147f4c53d27a231007633808deb7c5706387f3bc1e6131dc7"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/System.Xaml.resources.dll",
-      "sha256": "4da501c570d2ed257489201d9f76c7db234b836dac1986af5418ae6802d1296b"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/UIAutomationClient.resources.dll",
-      "sha256": "8ef5936db26b9945cfc2011b988f9706aa0c1fd97151f2fd845fac4414cfa9df"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "03eae5bb6644e1d3fdbd268a137606de2e724afbda589fdea6448f81d1001aab"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/UIAutomationProvider.resources.dll",
-      "sha256": "35d4080898897788165ce2b5c4ec760ba572782ffba6f1080d717c6505883587"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/UIAutomationTypes.resources.dll",
-      "sha256": "078a0738bcc1258dfa6b1218ffd978801c97db8a470565aec2f0b50f84288ff6"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/WindowsBase.resources.dll",
-      "sha256": "2f3ef615508a5c7c19ccb60ab7a4b6a87cfb011c34ad688893a026abb161a1d8"
-    },
-    {
-      "path": "Service/GameRemote.Host/pt-BR/WindowsFormsIntegration.resources.dll",
-      "sha256": "af95bd7a1e0df002124526268041d24e61778cab857f88d4016445092fedf870"
     },
     {
       "path": "Service/GameRemote.Host/ru/Microsoft.VisualBasic.Forms.resources.dll",
@@ -4694,74 +4082,6 @@
       "sha256": "1eef9b6721f7c1b28870320b7dc3c84eedaeafc08aee30146e2511625c0345cb"
     },
     {
-      "path": "Service/GameRemote.Host/tr/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "385bc803ee75756c18e19a5c0e93fd56f2fa1ae0ec7b2322e431d13985fb4084"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/PresentationCore.resources.dll",
-      "sha256": "24f9408a22703a7224c96ece6666d7c6ca212a4490a77724e1fb9a9dde046760"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/PresentationFramework.resources.dll",
-      "sha256": "5d9d1e2cb1ed36218ec073c2424bf2bb58656ac40df5af57f4d2c761fb422015"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/PresentationUI.resources.dll",
-      "sha256": "8f4c61b69dafe696c6a70657de2eff60d2a12461a95dc86657c3e6fff0322c64"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/ReachFramework.resources.dll",
-      "sha256": "661db0f7de28266c01d45b8bbc336730242a47d079cbbb1ad0fdc077c386e8cb"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "b70cff46e9308979f64c23267f0b1f6a2ec8a85b992f9f3fa8a8780ea2262225"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/System.Windows.Forms.Design.resources.dll",
-      "sha256": "373a90f9be0b3619c539b9300d61eedb6fac282577379cffffd9cce9b52c2764"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "bc7d846b7c1e9993e3ce082c7a26bb8031ccaf9ab953c79d4ec25d763d0af084"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/System.Windows.Forms.resources.dll",
-      "sha256": "907ce71127433714ca0c93236d0908f15145c41069faa0a5e55cf2e84447b939"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "16b8592db186105513b85dd43541b9f554158cc8901cdad2c4f6f077ddaeb1c0"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/System.Xaml.resources.dll",
-      "sha256": "aba3e4c4243aa37e596f7f5746bd9e5c220cc297e8ffac2938e7d8697235be8b"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/UIAutomationClient.resources.dll",
-      "sha256": "3f0266c947790f2d5c1cfca184b65027d83077bba7698c8e77e884355d48a446"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "1d1f2eed557e40ed6d8926cb886624a68ab7cdc057552a40b2e75cc8ce8e1da6"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/UIAutomationProvider.resources.dll",
-      "sha256": "9650589e2e933d37f1f820aeaf3b81238cfe9cfb1565b37d51fa6af3d7679683"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/UIAutomationTypes.resources.dll",
-      "sha256": "97fbd14a4ae7cd4792a490ca6bcb6f81c910eb70ac786faeff284d06fb459867"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/WindowsBase.resources.dll",
-      "sha256": "5ff7d24da9d4cb20799bbf34c35948e4d15e728d476c7e4e964fbd8e10f62e60"
-    },
-    {
-      "path": "Service/GameRemote.Host/tr/WindowsFormsIntegration.resources.dll",
-      "sha256": "3d6897be0292a83365e7d75182918ee5814d2e6dd769b782efdbbc5d94773786"
-    },
-    {
       "path": "Service/GameRemote.Host/vcruntime140_cor3.dll",
       "sha256": "02c6aa0e6e624411a9f19b0360a7865ab15908e26024510e5c38a9c08362c35a"
     },
@@ -4776,142 +4096,6 @@
     {
       "path": "Service/GameRemote.Host/wpfgfx_cor3.dll",
       "sha256": "3a9b23244309599ec9ae6f327580d063bafc99192753229dcb3be133e05c849c"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "1efd1a3b153c8b0207637e42141d2c18b9037dfa270b2258d448490b00049364"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/PresentationCore.resources.dll",
-      "sha256": "c93e7826accbeff1b3164098144ade49ecb850d6a6c307fb25b5ffa3d5c9dee8"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/PresentationFramework.resources.dll",
-      "sha256": "752226373b0f9a845280d2ede36012070eda54b1816eaa9a9813c579147921ee"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/PresentationUI.resources.dll",
-      "sha256": "0089760f2eec12e9ff39091fd978a9695304521db2b2f9e905d44d48f0ccca87"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/ReachFramework.resources.dll",
-      "sha256": "e2802a4a7220255b319aeb7ddf7f5f6856c782748ed7412623a962dd91ac3917"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "af3b943fcd4b658a5aefae65085466aa941db40ab94b6d93921fa313a009fd0e"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/System.Windows.Forms.Design.resources.dll",
-      "sha256": "9411632d87ad1c96e849a1fbf883743b127d5e7a1e5c961379fe96ae835cf6d2"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "e862f329258d9675a3067e45e0a747a64be6db5857694f9d82ddaf548beab970"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/System.Windows.Forms.resources.dll",
-      "sha256": "38a68e4ca0cc34cf71bcca0c8936242851424edb6e2555bb7ee7915fc2a74084"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "97b59f1025b4df9e7c356b7d1a99bbd661072d3c16a6595de602cea233799e28"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/System.Xaml.resources.dll",
-      "sha256": "b14b7ee883cbff9a8fbf0a7fc0667eea3ce80fd569ccda2caa036c499fa29bcc"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/UIAutomationClient.resources.dll",
-      "sha256": "ba860c59ec805bb02fe1172e5eb32a195af7b3d3434beec211962fd8d7787061"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "b1b60c0e65dfa1fabe469e4c1c8926b9e5849d8246d09ca4c252f5e6c3cd14b1"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/UIAutomationProvider.resources.dll",
-      "sha256": "ff8bc34aabcf8bcf592125f4fd0b53e0847236fedd6617cfeaf710f0b9c555ca"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/UIAutomationTypes.resources.dll",
-      "sha256": "7b81011782b4cf22cf17361a44bcf1384e04232f6cf29238a387c0591a4cf0bb"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/WindowsBase.resources.dll",
-      "sha256": "42d708b546835a6a394e1c20b52a347d3a04d7a8e2889d267b56486d46777818"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hans/WindowsFormsIntegration.resources.dll",
-      "sha256": "b47371bac8c12a88dc8dcf1ce32b6e1fc016ae8f1a48035879150a509e56c8e0"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/Microsoft.VisualBasic.Forms.resources.dll",
-      "sha256": "52d2befc538d009ee8c615704602676ab30cd10cba69e4b86d33c07d908191b0"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/PresentationCore.resources.dll",
-      "sha256": "e31c1284a4c579cc6a5197e523cdcb9313bbe8bac7748e7e29e99e4bc693c4ce"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/PresentationFramework.resources.dll",
-      "sha256": "00a4a0a92721fa6748d6892082cc709fe611fd66e2c7f6923726898c4548df2b"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/PresentationUI.resources.dll",
-      "sha256": "0cf57e9dfbfba02b03f3227a45852294fa1724a4eb5dd0c2ad00f84cf63e355e"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/ReachFramework.resources.dll",
-      "sha256": "ee3b47f1268386081bedcb06e3f6eaaa8e9b6093c4ce11c41ea5bd84a7e430b1"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/System.Windows.Controls.Ribbon.resources.dll",
-      "sha256": "a4868baf8195f197a7f7e9353456d69c7709e7a59d1fae95576acb648361601a"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/System.Windows.Forms.Design.resources.dll",
-      "sha256": "f3caa30ec46d559e3a201974a8c20bde12bb91ef3e9e2b2e9c5888d3490f59b5"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/System.Windows.Forms.Primitives.resources.dll",
-      "sha256": "604322cdbd4b9da03da43996c34591ac98948682551d2ccdbeeac6eebcafa52f"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/System.Windows.Forms.resources.dll",
-      "sha256": "23431c9784061e3b1830f275e6401d20fb5aa8021913348e798c90433e847e36"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/System.Windows.Input.Manipulations.resources.dll",
-      "sha256": "673709f3bf51ca359aa2d7c5a8d97a70ea3388b7458d36334bbd7fc9a3c134d8"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/System.Xaml.resources.dll",
-      "sha256": "1464ed352fc8bed9e0a55a165c8d2c5056b3f9968d41e5fb7ad3b0120f4fc2d4"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/UIAutomationClient.resources.dll",
-      "sha256": "4058ecdffc6c24de345d16022dd9093c11db404751351137900c9aca220cbdec"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/UIAutomationClientSideProviders.resources.dll",
-      "sha256": "b2a1598ca5692b40b70786dd78f8e08ac6c88758d3fc0a60e060c10813612eea"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/UIAutomationProvider.resources.dll",
-      "sha256": "a3d1df97bec13e7fbf76bd4e998062beec05f3d2240566ddafb2bda5e7dda7ac"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/UIAutomationTypes.resources.dll",
-      "sha256": "27cded3153f70963588815c30d153557bb6e362e6331fe2925d592d782f48a1c"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/WindowsBase.resources.dll",
-      "sha256": "ef9c94ec09a7fb945f3f79774c3e8f44a08dec0c3fe706c964e9f7df617245f6"
-    },
-    {
-      "path": "Service/GameRemote.Host/zh-Hant/WindowsFormsIntegration.resources.dll",
-      "sha256": "3c0f75eecf5c4643f42b9ab2e8ec0f05e291e6471341914dc8dafd54d43c6396"
     },
     {
       "path": "Service/HidSharp.dll",
@@ -5843,19 +5027,19 @@
     },
     {
       "path": "Torrent.Core.dll",
-      "sha256": "9d99114c6510e0068e7818a55fba9ec7c3f936003dd3eab932bcda7744925775"
+      "sha256": "8798c4ccd0a74fa515507d0b3fd6c40898f6ffc6ce28fd065a7a6e7f8c058797"
     },
     {
       "path": "Torrent.Core.pdb",
-      "sha256": "4744b8e2350df533153e2cc12aa6feb7f4db9432e41db0a5e7747ad28492e2cb"
+      "sha256": "0bb1b19838dea724a2b2f16d20ad778567506d7878a5c3046a7f9ce88c15f927"
     },
     {
       "path": "Torrent.MonoTorrent.dll",
-      "sha256": "fea1c1909d357a6ad75cb5a6810ebd4772a3b013f066792cd74dd275bd9dfbb4"
+      "sha256": "ab9dec24f0e60d676d10bef8d05c6ce04d4ec769de5f36e7f3fb626d9334a4de"
     },
     {
       "path": "Torrent.MonoTorrent.pdb",
-      "sha256": "0a09c372f685cc93be171ccf55b1ba9f37edd2d9e3b008da5057458045811aef"
+      "sha256": "a95a919b10682296eb2d5a30e662f5fbfdb8d1b299b4d503ec27eeb1127099db"
     },
     {
       "path": "UIAutomationClient.dll",
@@ -5927,7 +5111,7 @@
     },
     {
       "path": "launcher/EA/EaLauncher.exe",
-      "sha256": "d57b43d9e292a987ee721f34c461909c95161203fd20171e66c071f45b9e141e"
+      "sha256": "84466f36320da31dc006e1719ccdb7fc7d6ee7ca2318ad158e794d1831ab7fb7"
     },
     {
       "path": "launcher/EA/EaLauncher.pdb",
@@ -5995,7 +5179,7 @@
     },
     {
       "path": "launcher/EA/win-x64/AutoLogin.dll",
-      "sha256": "81892050a6eee8733313eabf3a2f2e95e51f7c95874f1d58fdadaec7794e311b"
+      "sha256": "450a6abe89e38b1a62f088f1bc32559decb9f0d9200fe1f27aabc4aae72e86aa"
     },
     {
       "path": "launcher/EA/win-x64/D3DCompiler_47_cor3.dll",
@@ -6007,15 +5191,15 @@
     },
     {
       "path": "launcher/EA/win-x64/EaLauncher.deps.json",
-      "sha256": "ee14bec3e1edeedc42aee1d03a41237e51f63da38eb6c83c8d156b964c002db5"
+      "sha256": "1d493043448b30fda7104b6148fe466e53d343693b4db3c62667b90dd2a039fd"
     },
     {
       "path": "launcher/EA/win-x64/EaLauncher.dll",
-      "sha256": "48e5f7395ec6acd3be1be06565e1c88884c7c5bd88244739f8bf1b2467cd50a6"
+      "sha256": "c9aa4260a9262d37d9fec774daf4b86634c0fa6142c96c3a158a8adcc2699bec"
     },
     {
       "path": "launcher/EA/win-x64/EaLauncher.exe",
-      "sha256": "22e7a083c5cd58fd913d0e954d036334807b3dfa7bcb30e947444c9e366be88f"
+      "sha256": "21ad585c0922c6ca801759fd87c3dd80a1e01e702a2cd2f0310324994a8158ac"
     },
     {
       "path": "launcher/EA/win-x64/EaLauncher.runtimeconfig.json",
@@ -6931,7 +6115,7 @@
     },
     {
       "path": "launcher/EA/win-x64/X6EaHelper.exe",
-      "sha256": "286daa76276591a3678f2f52bf03bdb7a0037ef2707f37b716988a8fdf0263cc"
+      "sha256": "e964124912f4b3ba65be187354300585e207dc9b35addaa5dbd616489fea30ef"
     },
     {
       "path": "launcher/EA/win-x64/clretwrc.dll",
@@ -7935,7 +7119,7 @@
     },
     {
       "path": "launcher/Ubisoft/UbisoftLauncher.exe",
-      "sha256": "d57b43d9e292a987ee721f34c461909c95161203fd20171e66c071f45b9e141e"
+      "sha256": "84466f36320da31dc006e1719ccdb7fc7d6ee7ca2318ad158e794d1831ab7fb7"
     },
     {
       "path": "launcher/Ubisoft/UbisoftLauncher.runtimeconfig.json",
@@ -7979,7 +7163,7 @@
     },
     {
       "path": "launcher/Ubisoft/win-x64/AutoLogin.dll",
-      "sha256": "81892050a6eee8733313eabf3a2f2e95e51f7c95874f1d58fdadaec7794e311b"
+      "sha256": "450a6abe89e38b1a62f088f1bc32559decb9f0d9200fe1f27aabc4aae72e86aa"
     },
     {
       "path": "launcher/Ubisoft/win-x64/D3DCompiler_47_cor3.dll",
@@ -8891,15 +8075,15 @@
     },
     {
       "path": "launcher/Ubisoft/win-x64/UbisoftLauncher.deps.json",
-      "sha256": "0a0fdc64d4cf3dbc20daf70b51da585122a690176f5235d502a019d233e5db84"
+      "sha256": "5bab998b23ad1bc504d6a23afbcf5e7e2b36b471bbab5b6386a3b141d7c681b3"
     },
     {
       "path": "launcher/Ubisoft/win-x64/UbisoftLauncher.dll",
-      "sha256": "c58e747fb33c97f2d067e6c58a5c52a80c9908d4d315782c032af3e85e9e3e29"
+      "sha256": "45a9982a06c5e2b494c748f1866d59d6ab30022fadd856c34884a88855e81286"
     },
     {
       "path": "launcher/Ubisoft/win-x64/UbisoftLauncher.exe",
-      "sha256": "4f3e8851e193e9c4377ab2e3d39b8ae29f78363d38e9d4370663c938ea6d6b92"
+      "sha256": "f8a0c13961299c3f24b1a72ce4081e6b0de0261196d197c2ef1003014cffd1c4"
     },
     {
       "path": "launcher/Ubisoft/win-x64/UbisoftLauncher.runtimeconfig.json",
@@ -9096,7 +8280,7 @@
   ],
   "nativeV2LegacySha256": "28b3299fcbce2fa6a4a38ec52fcead6f66ecedb8f244d75688b6af4f9f0f681a",
   "nativeV2OfferCompatSha256": "ba48cd5dcc8f7c6b8c31c2c89eaa6c6f4ac2fdb9abb3b70cd5d98c80ff322ce8",
-  "fileName": "6D6X6-2.5.329.0-win-x64-selfcontained.zip",
+  "fileName": "6D6X6-2.5.330.0-win-x64-selfcontained.zip",
   "nativeV2PreviousSha256": "d6831d56ba72985e7c0f513a7b1d3b1a4b2624be66266e63dcd1c2c50575f67d",
   "nativeV2Previous2Sha256": "a0217dc70b861c1f0d402378015205c39bbe6733e86c2027055866f50dfaafd7"
 }
