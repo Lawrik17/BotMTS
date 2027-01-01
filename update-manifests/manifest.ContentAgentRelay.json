@@ -1,17 +1,17 @@
 {
   "appId": "ContentAgentRelay",
-  "version": "1.1.6",
-  "size": 85557064,
-  "sha256": "aa7a1801471b69d28c98bdadb72d18a5a0ad4e06eb99a79f6817871e6d971b73",
-  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/relay-v1.1.6/ContentAgentRelay.exe",
+  "version": "1.1.7",
+  "size": 85633560,
+  "sha256": "bf9e231429df7ca28d872453ed7f0f3f8c57dceaee61fca124dd549e1f2581f6",
+  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/relay-v1.1.7/ContentAgentRelay.exe",
   "fileName": "ContentAgentRelay.exe",
-  "signature": "emFq0UCGA+fSIzldUpy2rRLjfC/NtJhRkRfVkhJy991PjqxEwXtwo6+BDfplQBlQFUvwLQy04he/RiBb/rXTyWAgXSxYQUwCnt/UZIA19hitkaqATlSV/Efk++nEXDU6PxAr8b5dcMdz4xU9XS0eREOtfP1+qHQUpIZWIT2/kX/nEe+12ZLANGvv5an4cVC8tjFDbmjdExI6VNI/jyFbB7l09w5F7BD7RtDeJWB3Z7palR+me0o5dTuFxD1Tzy0wPHt6MNSWXPXLON66AoGTOSYCDZyLp/p4IzusFB+his3IizsYNTJ14b7lfqzBe9i0W9ZnBLc22Hj500dQEPPoARJkcgcz24lKbEabNo6WK0qOuF88Et/ytdy/PiqB7BksLI+Up0X9RHPJy5cmKnyjqEX8G6vqW8EfWF8Cor41OnjEzAKRZsK4t8HPIUm9jr8TegBoTJvSgxVTy1ONuHef3qn92zIAx4pTlU8gu8nDeoUKFE0Bx27XX7zQDOOrGwfH",
-  "releaseNotes": "Добавлено автообновление с GitHub. Ретранслятор ждёт завершения заданий, проверяет подпись новой версии и возвращает предыдущую, если новая не запустилась.",
+  "signature": "vJFJNQyM7RwzEjkLGd+s9033OlRG5s5SmauxaXm4cIv6F7wpq5JiQagqSOHNmqgOWtXUcVMf+W+DrfG2DNn8Rv2luOO5Se0J6cqSfBkWhopkHlyBSngmZCk0DIIz3JrNFZ9QYqgUqntGfoVD81Byh7XqfEevM5WUL2vsihGatgXV7Z+uesy3nN5z+Ub35hSxHMYwgEOtWTtloKNTsfYFa/a5O/OuwW0JqQO2lRcPr9B2uyQL5vkxz/oAcPnRmB5p068H/ETZABxqRi+MCRnqs7gNzV+cX/37/hiEZSawrnHn1XxsCLgoIB62UK+BcQtOlR/ccqzOeJfU1/HJxaOHU0OJVtBtyGppRXlkaGDj3eFzJ+8lr/gajMoeAO9UB4JWWvSKmb7uGFpnTYgMhO66T9TXqHnXeGNjV00SI7E5TbrmGO8OcEnoRycwVZJW21qFrltG6k30ss3DLlv9k/l5xzjcRo6hn/Bw1yIPhNEyVFAh+L2uaDS7iRfkAfin1ygG",
+  "releaseNotes": "Главное окно ретранслятора и диалоги обновлены в едином стиле с AdminClient и BotStats.",
   "files": [
     {
       "path": "ContentAgentRelay.exe",
-      "sha256": "aa7a1801471b69d28c98bdadb72d18a5a0ad4e06eb99a79f6817871e6d971b73",
-      "size": 85557064
+      "sha256": "bf9e231429df7ca28d872453ed7f0f3f8c57dceaee61fca124dd549e1f2581f6",
+      "size": 85633560
     }
   ]
 }
