@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 26,
-  "version": "0.1.25",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.25/BotStats-0.1.25-arm64.apk",
-  "size": 16578040,
-  "sha256": "78c8265e05cabd01cea450d2e3132d2fe44b95ea602f840168f701c4f829e9cf",
-  "releaseNotes": "В EFF и ShaderTrainer видно, какие домашние ПК заняты тестом или администратором. Список обновляется без потери позиции и не меняет выбранный ПК. При временной недоступности удалённого стола приложение повторяет подключение, пока открыто окно."
+  "versionCode": 27,
+  "version": "0.1.26",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.26/BotStats-0.1.26-arm64.apk",
+  "size": 17152664,
+  "sha256": "6d0bbbb7cc995ffc02b31a7a14f4fb584ba39469e8c1cd4b7487a1f8dfb21fe5",
+  "releaseNotes": "Обновление BotStats Android 0.1.26"
 }
