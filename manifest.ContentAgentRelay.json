@@ -1,17 +1,17 @@
 {
   "appId": "ContentAgentRelay",
-  "version": "1.1.7",
-  "size": 85633560,
-  "sha256": "bf9e231429df7ca28d872453ed7f0f3f8c57dceaee61fca124dd549e1f2581f6",
-  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/relay-v1.1.7/ContentAgentRelay.exe",
+  "version": "1.1.8",
+  "size": 85636728,
+  "sha256": "5f30e3d21b5cf7e8f1789bb22c79c8a9719d6ffe170b5f51238360bb13ce2806",
+  "downloadUrl": "https://github.com/Lawrik17/BotMTS/releases/download/relay-v1.1.8/ContentAgentRelay.exe",
   "fileName": "ContentAgentRelay.exe",
-  "signature": "vJFJNQyM7RwzEjkLGd+s9033OlRG5s5SmauxaXm4cIv6F7wpq5JiQagqSOHNmqgOWtXUcVMf+W+DrfG2DNn8Rv2luOO5Se0J6cqSfBkWhopkHlyBSngmZCk0DIIz3JrNFZ9QYqgUqntGfoVD81Byh7XqfEevM5WUL2vsihGatgXV7Z+uesy3nN5z+Ub35hSxHMYwgEOtWTtloKNTsfYFa/a5O/OuwW0JqQO2lRcPr9B2uyQL5vkxz/oAcPnRmB5p068H/ETZABxqRi+MCRnqs7gNzV+cX/37/hiEZSawrnHn1XxsCLgoIB62UK+BcQtOlR/ccqzOeJfU1/HJxaOHU0OJVtBtyGppRXlkaGDj3eFzJ+8lr/gajMoeAO9UB4JWWvSKmb7uGFpnTYgMhO66T9TXqHnXeGNjV00SI7E5TbrmGO8OcEnoRycwVZJW21qFrltG6k30ss3DLlv9k/l5xzjcRo6hn/Bw1yIPhNEyVFAh+L2uaDS7iRfkAfin1ygG",
-  "releaseNotes": "Главное окно ретранслятора и диалоги обновлены в едином стиле с AdminClient и BotStats.",
+  "signature": "jtMa2FQrQSCANgMtHSnCopprHdkCnKgCYK3C0o7jLdNOzK8E6Mow55BMipJd5Nu9pdJGrbOOsl+2UQ1SaVJs/8VxEeA1mHsE35ucwg6w+oDmzQjyrWEcDf4qjHW36t/9XaYaLWzn8Qz2/p4DNPwFmojikh04mCj0oyoy76cJ0bn5h+ImGO6YM6hpvIudImKQxQ69YYcTsy6oGEoEohgCqM7FBEljl81+Ar808OZnjM94Y22S7U9kN5A8WbFfuBYoE419cXFnWiHgmJC/9m18qbsgRweHfGsC6b5hQ2KFuzs+kx99YLMLrznf+gLPnVWJoIfVQxFrSHPuIVIITnz+mb+k2rS1/0O5ARTpm/QLl/6DN+TN42huQmwAm+hxONu7sj6clVua65/w96jca4iaClBRA38NuODeam00Td0qwOWrCS2Bhqx308523tptDiIsZZ6LJCpoUh7ukxQbgrUDvXRhopWmTcHyOKuzJtLv4qJSr4i1RxK6S9pZOUSCeUko",
+  "releaseNotes": "Плановая сборка ретранслятора для выпуска 335 с обновлёнными общими компонентами BotStats.",
   "files": [
     {
       "path": "ContentAgentRelay.exe",
-      "sha256": "bf9e231429df7ca28d872453ed7f0f3f8c57dceaee61fca124dd549e1f2581f6",
-      "size": 85633560
+      "sha256": "5f30e3d21b5cf7e8f1789bb22c79c8a9719d6ffe170b5f51238360bb13ce2806",
+      "size": 85636728
     }
   ]
 }
