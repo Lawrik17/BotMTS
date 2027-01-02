@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 28,
-  "version": "0.1.27",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.27/BotStats-0.1.27-arm64.apk",
+  "versionCode": 29,
+  "version": "0.1.28",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.28/BotStats-0.1.28-arm64.apk",
   "size": 17283736,
-  "sha256": "a0d406814c8e20ee9e2d7d60ce69d0fbaa94fba62c3d0162fa37b9fd64b61ec2",
-  "releaseNotes": "Обновлён удалённый рабочий стол. Добавлены карточка игры, запись сценария шейдеров и выбор домашних ПК для раскатки. В альбомном режиме быстрые клавиши находятся сверху."
+  "sha256": "d63d562b4b186018f7f0253fdd8834e3e609eb1a2604e357109ce3a1bf37eead",
+  "releaseNotes": "Исправлен учёт сессий EFF. Добавлены история страниц мягкого сбора, раздельные статусы источников обновлений игр и поиск в карточке игры удалённого стола."
 }
