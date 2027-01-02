@@ -1,9 +1,9 @@
 {
   "packageName": "ru.botstats.mobile",
-  "versionCode": 27,
-  "version": "0.1.26",
-  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.26/BotStats-0.1.26-arm64.apk",
-  "size": 17152664,
-  "sha256": "6d0bbbb7cc995ffc02b31a7a14f4fb584ba39469e8c1cd4b7487a1f8dfb21fe5",
-  "releaseNotes": "Обновление BotStats Android 0.1.26"
+  "versionCode": 28,
+  "version": "0.1.27",
+  "apkUrl": "https://github.com/Lawrik17/BotMTS/releases/download/android-v0.1.27/BotStats-0.1.27-arm64.apk",
+  "size": 17283736,
+  "sha256": "a0d406814c8e20ee9e2d7d60ce69d0fbaa94fba62c3d0162fa37b9fd64b61ec2",
+  "releaseNotes": "Обновлён удалённый рабочий стол. Добавлены карточка игры, запись сценария шейдеров и выбор домашних ПК для раскатки. В альбомном режиме быстрые клавиши находятся сверху."
 }
